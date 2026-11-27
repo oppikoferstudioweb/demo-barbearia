@@ -1,12 +1,18 @@
-# Viking Blade Barber Club • Barber Shop Model
+# Viking Blade Barber Club — Site & Agendamento para Barbearia
 
-Modelo demonstrativo de alta conversão desenvolvido para barbearias premium e clubes de cavalheiros.
+Site moderno com estética escura e masculina para barbearia, trazendo tabela de serviços, localização integrada e fluxo guiado de agendamento direto para o WhatsApp.
 
-## Recursos
-- **Pré-Agendamento Rápido**: Sistema em etapas integrado direto no site, sem necessidade de banco de dados.
-- **Régua Interativa de Etapas**: Navegação dinâmica permitindo ao cliente alterar serviço, barbeiro, data ou turno a qualquer momento.
-- **Comanda Estruturada no WhatsApp**: Envio automático de resumo completo da reserva direto para a recepção da barbearia.
-- **Design Escuro & Responsivo**: Identidade visual focada no público masculino moderno.
+🔗 **Acesse ao vivo:** [demo-barbearia-seven.vercel.app](https://demo-barbearia-seven.vercel.app)
+
+## ✨ Funcionalidades Principais
+- **Catálogo de Cortes & Serviços:** Valores claros e seleção rápida de procedimento.
+- **Agendamento Guiado:** Escolha de serviço, unidade/barbeiro e envio formatado para o WhatsApp.
+- **Localização & Horários:** Informações completas de atendimento e rota rápida.
+
+## 🛠️ Tecnologias Utilizadas
+- HTML5, CSS3 & Tailwind CSS
+- JavaScript (ES6+)
+- Design Responsivo Mobile-First
 
 ---
-Desenvolvido por **Oppikofer • Studio Web**.
+Desenvolvido por **Wallace Oppikofer** • [Portfólio](https://oppikoferstudioweb.vercel.app)
