@@ -10,13 +10,19 @@
     <!-- Open Graph / Compartilhamento -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Viking Blade Barber Club">
+    <meta property="og:url" content="https://demo-barbearia-seven.vercel.app/">
     <meta property="og:title" content="Viking Blade Barber Club | Tradição &amp; Estilo Masculino">
     <meta property="og:description" content="Corte, barba, toalha quente e estilo masculino. Confira nossos serviços e agende seu horário pelo WhatsApp.">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:image" content="https://demo-barbearia-seven.vercel.app/og-cover.jpg">
+    <meta property="og:image:secure_url" content="https://demo-barbearia-seven.vercel.app/og-cover.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Viking Blade Barber Club | Tradição &amp; Estilo Masculino">
     <meta name="twitter:description" content="Corte, barba, toalha quente e estilo masculino. Confira nossos serviços e agende seu horário pelo WhatsApp.">
-    <meta name="twitter:image" content="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80">
+    <meta name="twitter:image" content="https://demo-barbearia-seven.vercel.app/og-cover.jpg">
 
     <!-- Favicon VB -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%23f59e0b' stroke-opacity='0.7' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23fbbf24' font-family='Georgia, serif' font-size='26' font-weight='bold'%3EVB%3C/text%3E%3C/svg%3E">
@@ -56,11 +62,11 @@
         }
     </style>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-slate-950">
+<body class="bg-slate-950 text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-amber-500 selection:text-slate-950">
 
     <!-- NAVBAR FIXA -->
     <nav class="fixed top-0 left-0 w-full bg-slate-950/90 backdrop-blur-md z-40 border-b border-slate-800">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-2">
             <!-- LOGO VIKING (SVG Vetorial Fictício) -->
             <a href="#" class="flex items-center gap-3 group">
                 <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center p-2 shadow-lg shadow-amber-500/20 group-hover:scale-105 transition">
@@ -85,8 +91,8 @@
             </div>
 
             <!-- BOTÃO CTA NAVBAR -->
-            <button onclick="abrirAgendamentoGeral()" 
-               class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl text-xs sm:text-sm transition flex items-center gap-2 shadow-lg shadow-amber-500/20 cursor-pointer">
+            <button type="button" onclick="abrirAgendamentoGeral()" 
+               class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-xl text-xs sm:text-sm transition flex items-center gap-2 shadow-lg shadow-amber-500/20 cursor-pointer shrink-0 whitespace-nowrap">
                 <i class="fa-solid fa-scissors text-sm"></i>
                 <span>Agendar Horário</span>
             </button>
@@ -128,9 +134,9 @@
 
             <!-- Chamada de Ação Principal com Efeito Ping -->
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <button onclick="abrirAgendamentoGeral()" class="w-full sm:w-auto relative inline-flex items-center justify-center px-8 py-4 font-extrabold text-slate-950 bg-amber-500 rounded-xl group overflow-hidden shadow-2xl shadow-amber-500/20 hover:scale-105 transition duration-300 cursor-pointer">
+                <button type="button" onclick="abrirAgendamentoGeral()" class="w-full sm:w-auto relative inline-flex items-center justify-center px-8 py-4 font-extrabold text-slate-950 bg-amber-500 rounded-xl group shadow-2xl shadow-amber-500/20 hover:scale-105 transition duration-300 cursor-pointer">
                     <span class="flex items-center gap-3">
-                        <i class="fa-solid fa-scissors text-lg"></i> ESCOLHER SERVIÇO & AGENDAR
+                        <i class="fa-solid fa-scissors text-lg"></i> ESCOLHER SERVIÇO &amp; AGENDAR
                     </span>
                     <span class="absolute -top-1 -right-1 flex h-4 w-4">
                         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
@@ -140,15 +146,15 @@
             </div>
 
             <!-- Detalhe de Horário abaixo do Hero -->
-            <div class="mt-12 flex items-center justify-center gap-6 text-xs text-slate-400 font-medium border-t border-slate-900 pt-6">
-                <div><i class="fa-regular fa-clock text-amber-500 mr-1.5"></i> Terça a Sáb: 09h às 20h</div>
+            <div class="mt-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-400 font-medium border-t border-slate-900 pt-6">
+                <div><i class="fa-regular fa-clock text-amber-500 mr-1.5"></i> Ter–Sex 09h–20h • Sáb 08h30–19h</div>
                 <div><i class="fa-solid fa-beer-mug-empty text-amber-500 mr-1.5"></i> Chopp Cortesia</div>
             </div>
         </div>
     </header>
 
     <!-- SEÇÃO DE SERVIÇOS (COM FOTOS REAIS EM CADA CARD) -->
-    <section id="servicos" class="py-24 px-4 bg-slate-900/50 border-t border-b border-slate-800">
+    <section id="servicos" class="scroll-mt-20 py-24 px-4 bg-slate-900/50 border-t border-b border-slate-800">
         <div class="max-w-6xl mx-auto">
             <div class="text-center mb-16">
                 <span class="text-xs uppercase tracking-widest text-amber-500 font-bold mb-2 inline-block">Nossos Valores</span>
@@ -239,14 +245,14 @@
     </section>
 
     <!-- MINI GALERIA DE CORTES -->
-    <section id="galeria" class="py-24 px-4 bg-slate-950">
+    <section id="galeria" class="scroll-mt-20 py-24 px-4 bg-slate-950">
         <div class="max-w-6xl mx-auto">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
                 <div>
                     <span class="text-xs uppercase tracking-widest text-amber-500 font-bold mb-2 block">Portfólio de Estilos</span>
                     <h2 class="text-3xl font-extrabold text-white">Nossos Trabalhos Recentes</h2>
                 </div>
-                <a href="https://instagram.com" target="_blank" class="mt-4 sm:mt-0 inline-flex items-center gap-2 text-sm text-amber-500 hover:text-amber-400 font-semibold transition">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="mt-4 sm:mt-0 inline-flex items-center gap-2 text-sm text-amber-500 hover:text-amber-400 font-semibold transition">
                     <i class="fa-brands fa-instagram text-lg"></i> Siga no Instagram &rarr;
                 </a>
             </div>
@@ -278,7 +284,7 @@
     </section>
 
     <!-- DIFERENCIAIS DO ESPAÇO -->
-    <section id="diferenciais" class="py-16 px-4 bg-slate-900 border-t border-slate-800">
+    <section id="diferenciais" class="scroll-mt-20 py-16 px-4 bg-slate-900 border-t border-slate-800">
         <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div class="p-4">
                 <i class="fa-solid fa-beer-mug-empty text-3xl text-amber-500 mb-3"></i>
@@ -304,7 +310,7 @@
     </section>
 
     <!-- LOCALIZAÇÃO E CONTATO -->
-    <section id="contato" class="py-20 px-4 bg-slate-950 border-t border-slate-800">
+    <section id="contato" class="scroll-mt-20 py-20 px-4 bg-slate-950 border-t border-slate-800">
         <div class="max-w-4xl mx-auto">
             <div class="text-center mb-12">
                 <span class="text-xs uppercase tracking-widest text-amber-500 font-bold mb-2 block">Venha Nos Visitar</span>
@@ -337,11 +343,11 @@
                 </div>
 
                 <div class="w-full md:w-auto flex flex-col gap-3 shrink-0">
-                    <a href="https://maps.google.com" target="_blank" 
+                    <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" 
                        class="px-6 py-3.5 bg-slate-800 hover:bg-slate-700 text-slate-100 font-bold rounded-xl text-sm transition flex items-center justify-center gap-2 border border-slate-700">
                         <i class="fa-solid fa-map-location-dot text-amber-500"></i> Abrir no Google Maps
                     </a>
-                    <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20tirar%20uma%20dúvida." target="_blank" 
+                    <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener noreferrer" 
                        class="px-6 py-3.5 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold rounded-xl text-sm transition flex items-center justify-center gap-2">
                         <i class="fa-brands fa-whatsapp text-base"></i> Conversar no WhatsApp
                     </a>
@@ -351,7 +357,7 @@
     </section>
 
     <!-- RODAPÉ -->
-    <footer class="py-12 bg-slate-950 border-t border-slate-900 text-center text-slate-500 text-xs">
+    <footer class="pt-12 pb-24 bg-slate-950 border-t border-slate-900 text-center text-slate-500 text-xs">
         <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-6">
             <div class="flex items-center gap-2">
                 <span class="font-black tracking-wider text-slate-300 uppercase">VIKING BLADE</span>
@@ -359,7 +365,7 @@
             </div>
             <div class="flex items-center gap-6 text-lg text-slate-400">
                 <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="hover:text-amber-500 transition" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20tirar%20uma%20dúvida." target="_blank" rel="noopener noreferrer" class="hover:text-amber-500 transition" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener noreferrer" class="hover:text-amber-500 transition" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
             </div>
             <p>© 2026 Viking Blade Barber. Todos os direitos reservados.</p>
         </div>
@@ -384,7 +390,7 @@
         </button>
 
         <!-- Caixa de Conversa / Pré-Agendamento -->
-        <div id="chatBox" class="hidden flex-col bg-slate-900 border border-slate-700/80 w-[320px] sm:w-[370px] rounded-2xl shadow-2xl overflow-hidden absolute bottom-16 right-0 max-h-[85vh]">
+        <div id="chatBox" class="hidden flex-col bg-slate-900 border border-slate-700/80 w-[calc(100vw-2.5rem)] max-w-[360px] sm:w-[370px] sm:max-w-none rounded-2xl shadow-2xl overflow-hidden absolute bottom-16 right-0 max-h-[min(80vh,560px)]">
             <!-- Topo do Chat -->
             <div class="bg-slate-950 p-4 border-b border-slate-800 flex items-center justify-between">
                 <div class="flex items-center gap-3">
@@ -447,6 +453,23 @@
         };
 
         const NUMERO_WHATSAPP = '5511999999999';
+        let chatStepTimer = null;
+
+        function escapeHtml(str) {
+            return String(str ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function agendarEtapa(fn, delay = 350) {
+            clearTimeout(chatStepTimer);
+            const opt = document.getElementById('chatOptions');
+            if (opt) opt.innerHTML = `<div class="text-center text-[11px] text-slate-500 py-2">Carregando...</div>`;
+            chatStepTimer = setTimeout(fn, delay);
+        }
 
         function toggleChat(forceState) {
             const chat = document.getElementById('chatBox');
@@ -546,6 +569,7 @@
         }
 
         function voltarParaServicos() {
+            clearTimeout(chatStepTimer);
             const cardIntro = document.querySelector('[data-step="card-intro"]');
             if (cardIntro) {
                 iniciarConversaPadrao();
@@ -558,18 +582,21 @@
         }
 
         function voltarParaBarbeiro() {
+            clearTimeout(chatStepTimer);
             limparMensagensApos('barbeiro');
             agendamento.barbeiro = '';
             mostrarOpcoesBarbeiro();
         }
 
         function voltarParaDia() {
+            clearTimeout(chatStepTimer);
             limparMensagensApos('dia');
             agendamento.dia = '';
             mostrarOpcoesDia();
         }
 
         function voltarParaTurno() {
+            clearTimeout(chatStepTimer);
             limparMensagensApos('turno');
             agendamento.turno = '';
             mostrarOpcoesTurno();
@@ -583,16 +610,17 @@
 
         // Inicia com um serviço pré-selecionado (vindo direto de um card de serviço)
         function iniciarAgendamento(servico, valor) {
+            clearTimeout(chatStepTimer);
             toggleChat(true);
             const chatMessages = document.getElementById('chatMessages');
             chatMessages.innerHTML = '';
             
             agendamento = { servico, valor, barbeiro: '', dia: '', turno: '', nome: '' };
 
-            adicionarMensagem(`Fala, guerreiro! Vi que você se interessou pelo <b>${servico}</b> (R$ ${valor},00).`, 'bot', 'card-intro');
+            adicionarMensagem(`Fala, guerreiro! Vi que você se interessou pelo <b>${escapeHtml(servico)}</b> (R$ ${valor},00).`, 'bot', 'card-intro');
             atualizarProgressBar('barbeiro');
             
-            setTimeout(() => {
+            agendarEtapa(() => {
                 adicionarMensagem(`Com qual dos nossos barbeiros você prefere agendar seu horário?`, 'bot', 'barbeiro-pergunta');
                 mostrarOpcoesBarbeiro();
             }, 400);
@@ -600,6 +628,7 @@
 
         // Fluxo padrão caso o usuário abra direto pelo botão flutuante
         function iniciarConversaPadrao() {
+            clearTimeout(chatStepTimer);
             const chatMessages = document.getElementById('chatMessages');
             chatMessages.innerHTML = '';
             agendamento = { servico: '', valor: 0, barbeiro: '', dia: '', turno: '', nome: '' };
@@ -640,7 +669,7 @@
             adicionarMensagem(`Quero agendar: ${servico}`, 'user', 'servico-escolhido');
             atualizarProgressBar('barbeiro');
 
-            setTimeout(() => {
+            agendarEtapa(() => {
                 adicionarMensagem(`Excelente escolha! Com qual dos nossos barbeiros você prefere agendar?`, 'bot', 'barbeiro-pergunta');
                 mostrarOpcoesBarbeiro();
             }, 350);
@@ -676,7 +705,7 @@
             adicionarMensagem(`Barbeiro: ${barbeiro}`, 'user', 'barbeiro-escolhido');
             atualizarProgressBar('dia');
 
-            setTimeout(() => {
+            agendarEtapa(() => {
                 adicionarMensagem(`Perfeito! Para qual dia você prefere o seu atendimento?`, 'bot', 'dia-pergunta');
                 mostrarOpcoesDia();
             }, 350);
@@ -709,7 +738,7 @@
             adicionarMensagem(`Dia: ${dia}`, 'user', 'dia-escolhido');
             atualizarProgressBar('turno');
 
-            setTimeout(() => {
+            agendarEtapa(() => {
                 adicionarMensagem(`Em qual turno você prefere ser atendido?`, 'bot', 'turno-pergunta');
                 mostrarOpcoesTurno();
             }, 350);
@@ -745,7 +774,7 @@
             adicionarMensagem(`Turno: ${turno}`, 'user', 'turno-escolhido');
             atualizarProgressBar('nome');
 
-            setTimeout(() => {
+            agendarEtapa(() => {
                 adicionarMensagem(`Quase pronto! Como podemos te chamar para registrar seu atendimento na recepção?`, 'bot', 'nome-pergunta');
                 mostrarInputNome();
             }, 350);
@@ -759,7 +788,7 @@
                 <div class="flex items-center gap-1.5 w-full">
                     <input id="clienteNomeInput" type="text" placeholder="Digite seu nome..." 
                            class="flex-1 bg-slate-800 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-500"
-                           onkeypress="if(event.key === 'Enter') confirmarNome();">
+                           onkeydown="if(event.key === 'Enter'){ event.preventDefault(); confirmarNome(); }">
                     <button onclick="confirmarNome()" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-4 py-2.5 rounded-xl text-xs transition cursor-pointer flex items-center gap-1 shrink-0">
                         <span>Avançar</span>
                         <i class="fa-solid fa-arrow-right text-[10px]"></i>
@@ -783,7 +812,7 @@
             adicionarMensagem(`Meu nome é: ${agendamento.nome}`, 'user', 'nome-escolhido');
             atualizarProgressBar('ticket');
 
-            setTimeout(() => {
+            agendarEtapa(() => {
                 mostrarTicketFinal();
             }, 400);
         }
@@ -799,10 +828,10 @@
                         <span class="text-[9px] bg-emerald-500/20 text-emerald-400 px-1.5 py-0.5 rounded border border-emerald-500/30 font-bold">100% Grátis</span>
                     </div>
                     <div class="space-y-1 text-[11px] leading-relaxed">
-                        <div><span class="text-slate-400">👤 Cliente:</span> <strong class="text-white">${agendamento.nome}</strong></div>
-                        <div><span class="text-slate-400">✂️ Serviço:</span> <strong class="text-amber-400">${agendamento.servico}</strong> <span class="text-slate-400 font-normal">(R$ ${agendamento.valor},00)</span></div>
-                        <div><span class="text-slate-400">🧔 Barbeiro:</span> <strong class="text-slate-100">${agendamento.barbeiro}</strong></div>
-                        <div><span class="text-slate-400">📅 Quando:</span> <strong class="text-white">${agendamento.dia} • ${agendamento.turno}</strong></div>
+                        <div><span class="text-slate-400">👤 Cliente:</span> <strong class="text-white">${escapeHtml(agendamento.nome)}</strong></div>
+                        <div><span class="text-slate-400">✂️ Serviço:</span> <strong class="text-amber-400">${escapeHtml(agendamento.servico)}</strong> <span class="text-slate-400 font-normal">(R$ ${agendamento.valor},00)</span></div>
+                        <div><span class="text-slate-400">🧔 Barbeiro:</span> <strong class="text-slate-100">${escapeHtml(agendamento.barbeiro)}</strong></div>
+                        <div><span class="text-slate-400">📅 Quando:</span> <strong class="text-white">${escapeHtml(agendamento.dia)} • ${escapeHtml(agendamento.turno)}</strong></div>
                     </div>
                 </div>
                 <p class="mt-2 text-slate-300 text-[11px]">Clique abaixo para enviar essa comanda ao WhatsApp da barbearia e confirmar seu horário:</p>
@@ -828,7 +857,7 @@
 
             const opt = document.getElementById('chatOptions');
             opt.innerHTML = `
-                <a href="${linkWhatsApp}" target="_blank" class="w-full text-center text-xs bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black px-4 py-3 rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20 active:scale-95">
+                <a href="${linkWhatsApp}" target="_blank" rel="noopener noreferrer" class="w-full text-center text-xs bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black px-4 py-3 rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20 active:scale-95">
                     <i class="fa-brands fa-whatsapp text-base"></i> Confirmar Horário no WhatsApp
                 </a>
                 <div class="grid grid-cols-2 gap-1.5 pt-1 border-t border-slate-800 text-[11px]">
@@ -844,6 +873,13 @@
                 </button>
             `;
         }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const chat = document.getElementById('chatBox');
+                if (chat && !chat.classList.contains('hidden')) toggleChat(false);
+            }
+        });
     </script>
 
     <!-- Lenis + GSAP ScrollTrigger -->
@@ -886,7 +922,7 @@
             if (!prefersReduced && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
                 gsap.registerPlugin(ScrollTrigger);
 
-                gsap.from('section:first-of-type h1, section:first-of-type p', {
+                gsap.from('header h1, header p', {
                     y: 22,
                     opacity: 0,
                     duration: 0.8,
