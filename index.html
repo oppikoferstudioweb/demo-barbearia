@@ -3,241 +3,417 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Viking Blade Barber Club | Tradição & Estilo Masculino</title>
-    <meta name="description" content="Barbearia clássica com atendimento de excelência: corte, barba, visagismo, toalha quente e ambiente exclusivo. Agende seu horário online.">
-    <meta name="theme-color" content="#0f172a">
+    <title>Viking Blade Barber Club | Barbearia Clássica & Visagismo</title>
+    <meta name="description" content="Barbearia com corte na tesoura e máquina, barba terapia com toalha quente e atendimento com hora marcada. Agende seu horário online.">
+    <meta name="theme-color" content="#110E0C">
+    <link rel="canonical" href="https://demo-barbearia-seven.vercel.app/">
 
     <!-- Open Graph / Compartilhamento -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:site_name" content="Viking Blade Barber Club">
     <meta property="og:url" content="https://demo-barbearia-seven.vercel.app/">
-    <meta property="og:title" content="Viking Blade Barber Club | Tradição &amp; Estilo Masculino">
-    <meta property="og:description" content="Corte, barba, toalha quente e estilo masculino. Confira nossos serviços e agende seu horário pelo WhatsApp.">
+    <meta property="og:title" content="Viking Blade Barber Club | Corte, Barba &amp; Hora Marcada">
+    <meta property="og:description" content="Corte degradê, barba terapia com toalha quente e chopp cortesia. Escolha o barbeiro e pré-agende pelo WhatsApp.">
     <meta property="og:image" content="https://demo-barbearia-seven.vercel.app/og-cover.jpg">
     <meta property="og:image:secure_url" content="https://demo-barbearia-seven.vercel.app/og-cover.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Viking Blade Barber Club — Corte, Barba e Agendamento Online">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Viking Blade Barber Club | Tradição &amp; Estilo Masculino">
-    <meta name="twitter:description" content="Corte, barba, toalha quente e estilo masculino. Confira nossos serviços e agende seu horário pelo WhatsApp.">
+    <meta name="twitter:title" content="Viking Blade Barber Club | Corte, Barba &amp; Hora Marcada">
+    <meta name="twitter:description" content="Corte degradê, barba terapia com toalha quente e chopp cortesia. Agende seu horário pelo WhatsApp.">
     <meta name="twitter:image" content="https://demo-barbearia-seven.vercel.app/og-cover.jpg">
 
     <!-- Favicon VB -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%23f59e0b' stroke-opacity='0.7' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23fbbf24' font-family='Georgia, serif' font-size='26' font-weight='bold'%3EVB%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C1D21'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%23FFD414' stroke-opacity='0.85' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23FFD414' font-family='sans-serif' font-size='26' font-weight='bold'%3EVB%3C/text%3E%3C/svg%3E">
+
+    <!-- Tipografia Display & UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
+                    fontFamily: {
+                        display: ['Outfit', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif']
+                    },
                     colors: {
-                        amber: {
-                            400: '#fbbf24',
-                            500: '#f59e0b',
-                            600: '#d97706',
+                        ebony: {
+                            950: '#110E0C',
+                            900: '#1A1512',
+                            800: '#241E1A',
+                            700: '#342B25'
+                        },
+                        sand: {
+                            100: '#F4EDE4',
+                            300: '#C8B9A6',
+                            400: '#9E8D7B',
+                            500: '#786859'
+                        },
+                        bronze: {
+                            400: '#CFA978',
+                            500: '#B89365'
+                        },
+                        hornet: {
+                            400: '#FFE04D',
+                            500: '#FFD414',
+                            600: '#E5BE00'
                         }
                     }
                 }
             }
         }
     </script>
+
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
     <style>
-        /* Suavização de rolagem e scrollbar personalizada */
+        /* Paleta Criação Própria — Barbearia Couro & Ébano (Regra 60-30-10) */
+        :root {
+            --cor-60: #1A1512;
+            --cor-60-deep: #110E0C;
+            --cor-60-card: #241E1A;
+            --cor-30: #F4EDE4;
+            --cor-30-apoio: #C8B9A6;
+            --cor-30-bronze: #B89365;
+            --cor-10: #FFD414;
+            --cor-10-hover: #E5BE00;
+            --cor-10-texto: #110E0C;
+        }
+
+        html, body {
+            background-color: var(--cor-60-deep);
+            color: var(--cor-30-apoio);
+            overflow-x: clip;
+        }
+
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Scrollbar neutra e discreta */
         ::-webkit-scrollbar {
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #0f172a;
+            background: var(--cor-60-deep);
         }
         ::-webkit-scrollbar-thumb {
-            background: #334155;
+            background: #342B25;
             border-radius: 4px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #f59e0b;
+            background: #524339;
+        }
+
+        /* Assinatura de movimento: corte seco de navalha no Hero */
+        .razor-reveal {
+            will-change: clip-path, opacity, transform;
+        }
+
+        /* Transição do widget de pré-agendamento */
+        #chatBox {
+            opacity: 0;
+            transform: translateY(12px) scale(0.97);
+            transform-origin: bottom right;
+            pointer-events: none;
+            transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        #chatBox.is-open {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+            pointer-events: auto;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            #chatBox {
+                transition: none;
+            }
         }
     </style>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-amber-500 selection:text-slate-950">
+<body class="bg-ebony-950 text-sand-300 font-sans antialiased selection:bg-hornet-500 selection:text-ebony-900">
 
     <!-- NAVBAR FIXA -->
-    <nav class="fixed top-0 left-0 w-full bg-slate-950/90 backdrop-blur-md z-40 border-b border-slate-800">
+    <nav class="fixed top-0 left-0 w-full bg-ebony-950/90 backdrop-blur-md z-40 border-b border-ebony-800">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-2">
-            <!-- LOGO VIKING (SVG Vetorial Fictício) -->
+            <!-- LOGO VIKING -->
             <a href="#" class="flex items-center gap-3 group">
-                <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center p-2 shadow-lg shadow-amber-500/20 group-hover:scale-105 transition">
-                    <!-- Ícone de Machado / Elmo Viking Estilizado -->
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" class="w-full h-full text-slate-950 stroke-[2.2]">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" opacity="0"/>
+                <div class="w-10 h-10 rounded-xl bg-ebony-800 border border-ebony-700 flex items-center justify-center p-2 group-hover:border-sand-400 transition">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" class="w-full h-full text-sand-100 stroke-[2]">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M4 7l8-4 8 4M4 17l8 4 8-4M7 9v6M17 9v6" />
                     </svg>
                 </div>
                 <div>
-                    <span class="block text-lg font-black tracking-wider uppercase text-white leading-tight">VIKING <span class="text-amber-500">BLADE</span></span>
-                    <span class="block text-[10px] tracking-widest text-slate-400 uppercase font-semibold">Barber Club</span>
+                    <span class="block font-display text-lg font-black tracking-wider uppercase text-sand-100 leading-tight">VIKING <span class="text-sand-300">BLADE</span></span>
+                    <span class="block text-[10px] tracking-[0.2em] text-sand-400 uppercase font-semibold">Barber Club</span>
                 </div>
             </a>
 
             <!-- MENU DESKTOP -->
-            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
-                <a href="#servicos" class="hover:text-amber-500 transition">Serviços</a>
-                <a href="#galeria" class="hover:text-amber-500 transition">Galeria</a>
-                <a href="#diferenciais" class="hover:text-amber-500 transition">O Espaço</a>
-                <a href="#contato" class="hover:text-amber-500 transition">Localização</a>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-sand-300">
+                <a href="#servicos" class="hover:text-sand-100 transition">Serviços</a>
+                <a href="#equipe" class="hover:text-sand-100 transition">Barbeiros</a>
+                <a href="#galeria" class="hover:text-sand-100 transition">Galeria</a>
+                <a href="#avaliacoes" class="hover:text-sand-100 transition">Avaliações</a>
+                <a href="#contato" class="hover:text-sand-100 transition">Localização</a>
             </div>
 
-            <!-- BOTÃO CTA NAVBAR -->
-            <button type="button" onclick="abrirAgendamentoGeral()" 
-               class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-xl text-xs sm:text-sm transition flex items-center gap-2 shadow-lg shadow-amber-500/20 cursor-pointer shrink-0 whitespace-nowrap">
-                <i class="fa-solid fa-scissors text-sm"></i>
+            <!-- BOTÃO CTA NAVBAR (10% Impacto) -->
+            <button type="button" onclick="abrirAgendamentoGeral()"
+               class="bg-hornet-500 hover:bg-hornet-600 text-ebony-900 font-extrabold px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl text-xs sm:text-sm transition flex items-center gap-2 shadow-lg shadow-black/30 cursor-pointer shrink-0 whitespace-nowrap active:scale-95">
+                <i class="fa-solid fa-scissors text-xs"></i>
                 <span>Agendar Horário</span>
             </button>
         </div>
     </nav>
 
-    <!-- HERO SECTION -->
-    <header class="relative min-h-[95vh] flex items-center justify-center pt-24 px-4 text-center overflow-hidden">
-        <!-- Fundo Imagem de Alta Qualidade com Gradiente Escuro -->
-        <div class="absolute inset-0 z-0">
-            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=80" 
-                 alt="Cadeiras e ambiente de Barbearia Viking" 
-                 class="w-full h-full object-cover opacity-20 filter grayscale">
-            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/80 to-transparent"></div>
-        </div>
+    <!-- HERO SECTION — SPLIT SCREEN ASSIMÉTRICO (IMAGEM VISÍVEL NO MOBILE E DESKTOP) -->
+    <header class="relative min-h-[100svh] flex items-center pt-24 pb-12 lg:pb-16 px-4 sm:px-6 bg-ebony-950 overflow-hidden">
+        <!-- Halo quente sutil de fundo -->
+        <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse 65% 55% at 75% 35%, rgba(184, 147, 101, 0.12), transparent 70%);"></div>
 
-        <div class="relative z-10 max-w-3xl mx-auto py-12">
-            <!-- Selo de Avaliação -->
-            <div class="inline-flex items-center gap-2 py-1.5 px-4 bg-slate-900/90 border border-amber-500/30 rounded-full text-xs font-semibold mb-6 shadow-md">
-                <span class="text-amber-400 flex text-xs">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                </span>
-                <span class="text-slate-300">4.9 no Google (+500 clientes)</span>
+        <div class="relative z-10 max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-12 items-center">
+            <!-- Coluna Esquerda (Desktop) / Abaixo da Foto (Mobile): Copy + Ação -->
+            <div class="lg:col-span-6 text-left order-last lg:order-first">
+                <!-- Selo de Avaliação -->
+                <div class="inline-flex items-center gap-2.5 py-1.5 px-3.5 bg-ebony-900 border border-ebony-700 rounded-full text-xs font-semibold mb-4 lg:mb-6">
+                    <span class="text-hornet-500 flex gap-0.5 text-[11px]" aria-hidden="true">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </span>
+                    <span class="text-sand-100 tabular-nums">4.9 no Google • +500 avaliações</span>
+                </div>
+
+                <!-- Título Principal -->
+                <h1 class="razor-reveal font-display text-3xl sm:text-5xl lg:text-[3.4rem] font-black uppercase tracking-tight text-sand-100 mb-4 lg:mb-5 leading-[1.04]">
+                    Corte preciso, <br class="hidden sm:block">
+                    barba na navalha e <br class="hidden sm:block">
+                    zero espera.
+                </h1>
+
+                <p class="razor-reveal text-sand-300 text-sm sm:text-lg mb-6 lg:mb-8 max-w-[52ch] leading-relaxed">
+                    Degradê alinhado, barba terapia com toalha quente e chopp gelado por conta da casa. Escolha o barbeiro e deixe seu horário pré-reservado em menos de um minuto.
+                </p>
+
+                <!-- Chamada de Ação Principal (10% Impacto) + Secundária -->
+                <div class="razor-reveal flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                    <button type="button" onclick="abrirAgendamentoGeral()"
+                        class="inline-flex items-center justify-center gap-2.5 px-7 py-4 font-extrabold text-ebony-950 bg-hornet-500 hover:bg-hornet-600 rounded-xl shadow-xl shadow-black/50 transition active:scale-[0.98] cursor-pointer text-sm sm:text-base">
+                        <i class="fa-solid fa-scissors text-sm"></i>
+                        <span>Escolher Serviço e Agendar</span>
+                    </button>
+                    <a href="#servicos"
+                        class="inline-flex items-center justify-center gap-2 px-6 py-4 font-semibold text-sand-100 bg-ebony-900 hover:bg-ebony-800 border border-ebony-700 rounded-xl transition text-sm sm:text-base">
+                        <span>Ver Tabela de Valores</span>
+                        <i class="fa-solid fa-arrow-down text-xs text-bronze-400"></i>
+                    </a>
+                </div>
+
+                <!-- Metadados rápidos -->
+                <div class="mt-7 lg:mt-10 pt-5 border-t border-ebony-800 grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs text-sand-400 font-medium">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-regular fa-clock text-bronze-400"></i>
+                        <span>Ter–Sex 09h–20h</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-regular fa-calendar text-bronze-400"></i>
+                        <span>Sáb 08h30–19h</span>
+                    </div>
+                    <div class="flex items-center gap-2 col-span-2 sm:col-span-1">
+                        <i class="fa-solid fa-beer-mug-empty text-bronze-400"></i>
+                        <span>1º Chopp cortesia no combo</span>
+                    </div>
+                </div>
             </div>
 
-            <!-- Título Principal -->
-            <h1 class="text-4xl sm:text-6xl font-black uppercase tracking-tight text-white mb-6 leading-tight">
-                Estilo, Navalha e <br class="hidden sm:block">
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600">Tradição Viking</span>
-            </h1>
+            <!-- Coluna Direita (Desktop) / Topo Imediato (Mobile): Foto Realista da Barbearia -->
+            <div class="lg:col-span-6 order-first lg:order-last">
+                <div class="razor-reveal relative rounded-2xl overflow-hidden border border-ebony-700 bg-ebony-900 shadow-2xl shadow-black/70 aspect-[16/10] sm:aspect-[16/10] lg:aspect-[4/3]">
+                    <img src="./hero-barbearia.jpg"
+                         alt="Interior da Viking Blade Barber Club com poltronas de couro e espelhos iluminados"
+                         fetchpriority="high"
+                         width="1200"
+                         height="900"
+                         class="w-full h-full object-cover object-center">
+                    <div class="absolute inset-0 bg-gradient-to-t from-ebony-950/90 via-ebony-950/15 to-transparent"></div>
 
-            <p class="text-slate-400 text-base sm:text-lg mb-8 max-w-xl mx-auto leading-relaxed">
-                Mais do que um corte: uma experiência de cuidado masculino com toalha quente, navalha afiada e cerveja gelada.
-            </p>
-
-            <!-- Chamada de Ação Principal com Efeito Ping -->
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <button type="button" onclick="abrirAgendamentoGeral()" class="w-full sm:w-auto relative inline-flex items-center justify-center px-8 py-4 font-extrabold text-slate-950 bg-amber-500 rounded-xl group shadow-2xl shadow-amber-500/20 hover:scale-105 transition duration-300 cursor-pointer">
-                    <span class="flex items-center gap-3">
-                        <i class="fa-solid fa-scissors text-lg"></i> ESCOLHER SERVIÇO &amp; AGENDAR
-                    </span>
-                    <span class="absolute -top-1 -right-1 flex h-4 w-4">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-4 w-4 bg-amber-500"></span>
-                    </span>
-                </button>
-            </div>
-
-            <!-- Detalhe de Horário abaixo do Hero -->
-            <div class="mt-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-400 font-medium border-t border-slate-900 pt-6">
-                <div><i class="fa-regular fa-clock text-amber-500 mr-1.5"></i> Ter–Sex 09h–20h • Sáb 08h30–19h</div>
-                <div><i class="fa-solid fa-beer-mug-empty text-amber-500 mr-1.5"></i> Chopp Cortesia</div>
+                    <!-- Card Flutuante Discreto -->
+                    <div class="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 bg-ebony-950/90 backdrop-blur-md border border-ebony-700 rounded-xl p-3 sm:p-4 flex items-center justify-between gap-3">
+                        <div>
+                            <span class="block text-[10px] uppercase tracking-[0.18em] text-bronze-400 font-semibold">Atendimento</span>
+                            <span class="block text-xs sm:text-sm font-bold text-sand-100 mt-0.5">Hora marcada, sem fila</span>
+                        </div>
+                        <button type="button" onclick="iniciarAgendamento('Combo Viking Blade (Corte + Barba + Chopp)', 80)"
+                            class="bg-hornet-500 hover:bg-hornet-600 text-ebony-950 font-extrabold text-xs px-3.5 py-2 rounded-lg transition cursor-pointer shrink-0 tabular-nums">
+                            Combo R$ 80
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
     </header>
 
-    <!-- SEÇÃO DE SERVIÇOS (COM FOTOS REAIS EM CADA CARD) -->
-    <section id="servicos" class="scroll-mt-20 py-24 px-4 bg-slate-900/50 border-t border-b border-slate-800">
+    <!-- SEÇÃO DE SERVIÇOS -->
+    <section id="servicos" class="scroll-mt-20 py-24 px-4 sm:px-6 bg-ebony-900 border-t border-b border-ebony-800">
         <div class="max-w-6xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-xs uppercase tracking-widest text-amber-500 font-bold mb-2 inline-block">Nossos Valores</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Serviços Especializados</h2>
-                <p class="text-slate-400 text-sm mt-3 max-w-md mx-auto">Escolha o serviço desejado e garanta o seu atendimento sem filas de espera.</p>
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.2em] text-bronze-400 font-bold mb-2 block">Tabela de Serviços</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-sand-100 tracking-tight">Escolha seu atendimento</h2>
+                </div>
+                <p class="text-sand-400 text-sm max-w-md">
+                    Valores transparentes. Clique em agendar para escolher o barbeiro, o dia e enviar a comanda pronta no WhatsApp.
+                </p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
                 <!-- Card 1: Corte -->
-                <div class="bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden hover:border-amber-500/50 transition duration-300 flex flex-col group">
-                    <div class="h-48 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80" 
-                             alt="Corte Degradê Profissional" 
+                <article class="bg-ebony-950 border border-ebony-800 rounded-2xl overflow-hidden hover:border-ebony-700 transition duration-300 flex flex-col group">
+                    <div class="h-52 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80"
+                             alt="Corte Degradê Profissional"
+                             loading="lazy"
+                             width="600"
+                             height="400"
                              class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <span class="absolute bottom-3 left-3 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-semibold text-amber-500 border border-slate-800">
+                        <span class="absolute bottom-3 left-3 bg-ebony-950/90 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-semibold text-sand-100 border border-ebony-700">
                             Cabelo
                         </span>
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
-                            <h3 class="text-xl font-bold text-white mb-2">Corte Viking Clássico / Fade</h3>
-                            <p class="text-slate-400 text-sm mb-6">Lavagem especial com shampoo refrescante, corte estilizado na tesoura ou máquina e finalização com pomada matte.</p>
+                            <h3 class="font-display text-xl font-bold text-sand-100 mb-2">Corte Clássico ou Fade</h3>
+                            <p class="text-sand-400 text-sm mb-6 leading-relaxed">
+                                Lavagem refrescante, corte na tesoura ou degradê na máquina e finalização com pomada matte.
+                            </p>
                         </div>
-                        <div class="border-t border-slate-800/80 pt-4 flex items-center justify-between">
-                            <span class="text-2xl font-black text-amber-500">R$ 50<span class="text-xs text-slate-500 font-normal">,00</span></span>
-                            <button onclick="iniciarAgendamento('Corte Viking Clássico / Fade', 50)" 
-                               class="bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-white font-bold px-4 py-2 rounded-lg text-xs transition cursor-pointer flex items-center gap-1.5 active:scale-95">
+                        <div class="border-t border-ebony-800 pt-4 flex items-center justify-between">
+                            <span class="font-display text-2xl font-black text-sand-100 tabular-nums">R$ 50<span class="text-xs text-sand-500 font-normal">,00</span></span>
+                            <button type="button" onclick="iniciarAgendamento('Corte Viking Clássico / Fade', 50)"
+                               aria-label="Agendar Corte Clássico ou Fade"
+                               class="bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 font-bold px-4 py-2.5 rounded-lg text-xs transition cursor-pointer flex items-center gap-1.5 active:scale-95">
                                 <i class="fa-solid fa-calendar-check text-[11px]"></i> Agendar
                             </button>
                         </div>
                     </div>
-                </div>
+                </article>
 
                 <!-- Card 2: Barba Terapia -->
-                <div class="bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden hover:border-amber-500/50 transition duration-300 flex flex-col group">
-                    <div class="h-48 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80" 
-                             alt="Alinhamento de Barba com Toalha Quente" 
+                <article class="bg-ebony-950 border border-ebony-800 rounded-2xl overflow-hidden hover:border-ebony-700 transition duration-300 flex flex-col group">
+                    <div class="h-52 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80"
+                             alt="Alinhamento de Barba com Toalha Quente"
+                             loading="lazy"
+                             width="600"
+                             height="400"
                              class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <span class="absolute bottom-3 left-3 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-semibold text-amber-500 border border-slate-800">
+                        <span class="absolute bottom-3 left-3 bg-ebony-950/90 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-semibold text-sand-100 border border-ebony-700">
                             Barba
                         </span>
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
-                            <h3 class="text-xl font-bold text-white mb-2">Barba Terapia Completa</h3>
-                            <p class="text-slate-400 text-sm mb-6">Tratamento com toalha quente, abertura de poros, óleos essenciais, desenho detalhado na navalha e pós-barba balsâmico.</p>
+                            <h3 class="font-display text-xl font-bold text-sand-100 mb-2">Barba Terapia Completa</h3>
+                            <p class="text-sand-400 text-sm mb-6 leading-relaxed">
+                                Toalha quente para abrir os poros, óleos essenciais, desenho limpo na navalha e balm pós-barba.
+                            </p>
                         </div>
-                        <div class="border-t border-slate-800/80 pt-4 flex items-center justify-between">
-                            <span class="text-2xl font-black text-amber-500">R$ 40<span class="text-xs text-slate-500 font-normal">,00</span></span>
-                            <button onclick="iniciarAgendamento('Barba Terapia Completa', 40)" 
-                               class="bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-white font-bold px-4 py-2 rounded-lg text-xs transition cursor-pointer flex items-center gap-1.5 active:scale-95">
+                        <div class="border-t border-ebony-800 pt-4 flex items-center justify-between">
+                            <span class="font-display text-2xl font-black text-sand-100 tabular-nums">R$ 40<span class="text-xs text-sand-500 font-normal">,00</span></span>
+                            <button type="button" onclick="iniciarAgendamento('Barba Terapia Completa', 40)"
+                               aria-label="Agendar Barba Terapia Completa"
+                               class="bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 font-bold px-4 py-2.5 rounded-lg text-xs transition cursor-pointer flex items-center gap-1.5 active:scale-95">
                                 <i class="fa-solid fa-calendar-check text-[11px]"></i> Agendar
                             </button>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- Card 3: Combo Completo (Destaque) -->
-                <div class="bg-slate-950 border-2 border-amber-500 rounded-2xl overflow-hidden shadow-xl shadow-amber-500/10 flex flex-col relative group">
-                    <span class="absolute top-3 right-3 z-10 bg-amber-500 text-slate-950 font-black text-[10px] tracking-wider px-3 py-1 rounded-full uppercase">
-                        Recomendado
+                <!-- Card 3: Combo Completo (Destaque 10%) -->
+                <article class="bg-ebony-950 border border-ebony-700 rounded-2xl overflow-hidden shadow-2xl shadow-black/50 flex flex-col relative group">
+                    <span class="absolute top-3 right-3 z-10 bg-hornet-500 text-ebony-900 font-black text-[10px] tracking-wider px-3 py-1 rounded-full uppercase">
+                        Mais Pedido
                     </span>
-                    <div class="h-48 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80" 
-                             alt="Combo Barba e Cabelo Masculino" 
+                    <div class="h-52 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80"
+                             alt="Combo Barba e Cabelo Masculino"
+                             loading="lazy"
+                             width="800"
+                             height="533"
                              class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <span class="absolute bottom-3 left-3 bg-amber-500/90 text-slate-950 px-3 py-1 rounded-lg text-xs font-bold">
+                        <span class="absolute bottom-3 left-3 bg-ebony-950/90 backdrop-blur-md text-sand-100 px-3 py-1 rounded-lg text-xs font-semibold border border-ebony-700">
                             Combo VIP
                         </span>
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
-                            <h3 class="text-xl font-bold text-white mb-2">Combo Viking Blade</h3>
-                            <p class="text-slate-300 text-sm mb-6">Corte estilizado + Barboterapia completa com toalha quente + Sobrancelha na navalha + 1 Chopp artesanal.</p>
+                            <h3 class="font-display text-xl font-bold text-sand-100 mb-2">Combo Viking Blade</h3>
+                            <p class="text-sand-300 text-sm mb-6 leading-relaxed">
+                                Corte completo + barboterapia com toalha quente + sobrancelha na navalha + 1 chopp artesanal por nossa conta.
+                            </p>
                         </div>
-                        <div class="border-t border-slate-800/80 pt-4 flex items-center justify-between">
-                            <span class="text-2xl font-black text-amber-500">R$ 80<span class="text-xs text-slate-500 font-normal">,00</span></span>
-                            <button onclick="iniciarAgendamento('Combo Viking Blade (Corte + Barba + Chopp)', 80)" 
-                               class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-black px-4 py-2 rounded-lg text-xs transition cursor-pointer flex items-center gap-1.5 shadow-md shadow-amber-500/20 active:scale-95">
+                        <div class="border-t border-ebony-800 pt-4 flex items-center justify-between">
+                            <div>
+                                <span class="font-display text-2xl font-black text-hornet-500 tabular-nums">R$ 80<span class="text-xs text-sand-400 font-normal">,00</span></span>
+                            </div>
+                            <button type="button" onclick="iniciarAgendamento('Combo Viking Blade (Corte + Barba + Chopp)', 80)"
+                               aria-label="Agendar Combo Viking Blade"
+                               class="bg-hornet-500 hover:bg-hornet-600 text-ebony-900 font-extrabold px-4 py-2.5 rounded-lg text-xs transition cursor-pointer flex items-center gap-1.5 active:scale-95">
                                 <i class="fa-solid fa-crown text-[10px]"></i> Agendar Combo
                             </button>
                         </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- EQUIPE DE BARBEIROS -->
+    <section id="equipe" class="scroll-mt-20 py-20 px-4 sm:px-6 bg-ebony-950 border-b border-ebony-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-xs uppercase tracking-[0.2em] text-bronze-400 font-bold mb-2 block">Quem Atende Você</span>
+                <h2 class="font-display text-3xl font-extrabold text-sand-100 tracking-tight">Nossos Barbeiros</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <div class="bg-ebony-900 border border-ebony-800 rounded-2xl p-5 flex items-center gap-5">
+                    <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=300&q=80"
+                         alt="Erik Machado — Especialista em Fade e Tesoura"
+                         loading="lazy"
+                         width="120"
+                         height="120"
+                         class="w-20 h-20 rounded-xl object-cover border border-ebony-700 shrink-0">
+                    <div class="flex-1 min-w-0">
+                        <h3 class="font-display text-lg font-bold text-sand-100">Erik Machado</h3>
+                        <p class="text-xs text-sand-400 mt-0.5">Fade, Degradê &amp; Corte na Tesoura</p>
+                        <p class="text-xs text-sand-300 mt-2">8 anos de bancada focado em visagismo e acabamento limpo.</p>
+                    </div>
+                </div>
+
+                <div class="bg-ebony-900 border border-ebony-800 rounded-2xl p-5 flex items-center gap-5">
+                    <img src="https://images.unsplash.com/photo-1593702295094-aea22597af65?auto=format&fit=crop&w=300&q=80"
+                         alt="Ragnar — Mestre da Barba e Navalha"
+                         loading="lazy"
+                         width="120"
+                         height="120"
+                         class="w-20 h-20 rounded-xl object-cover border border-ebony-700 shrink-0">
+                    <div class="flex-1 min-w-0">
+                        <h3 class="font-display text-lg font-bold text-sand-100">Ragnar</h3>
+                        <p class="text-xs text-sand-400 mt-0.5">Barba Terapia &amp; Navalha Clássica</p>
+                        <p class="text-xs text-sand-300 mt-2">Especialista em barbas cheias, toalha quente e alinhamento facial.</p>
                     </div>
                 </div>
             </div>
@@ -245,110 +421,153 @@
     </section>
 
     <!-- MINI GALERIA DE CORTES -->
-    <section id="galeria" class="scroll-mt-20 py-24 px-4 bg-slate-950">
+    <section id="galeria" class="scroll-mt-20 py-24 px-4 sm:px-6 bg-ebony-950">
         <div class="max-w-6xl mx-auto">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
                 <div>
-                    <span class="text-xs uppercase tracking-widest text-amber-500 font-bold mb-2 block">Portfólio de Estilos</span>
-                    <h2 class="text-3xl font-extrabold text-white">Nossos Trabalhos Recentes</h2>
+                    <span class="text-xs uppercase tracking-[0.2em] text-bronze-400 font-bold mb-2 block">Portfólio de Estilos</span>
+                    <h2 class="font-display text-3xl font-extrabold text-sand-100 tracking-tight">Trabalhos Recentes</h2>
                 </div>
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="mt-4 sm:mt-0 inline-flex items-center gap-2 text-sm text-amber-500 hover:text-amber-400 font-semibold transition">
-                    <i class="fa-brands fa-instagram text-lg"></i> Siga no Instagram &rarr;
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm text-sand-100 hover:text-hornet-500 font-semibold transition">
+                    <i class="fa-brands fa-instagram text-lg"></i> Siga no Instagram <span aria-hidden="true">&rarr;</span>
                 </a>
             </div>
 
             <!-- Grade 4 Fotos -->
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div class="rounded-xl overflow-hidden aspect-square border border-slate-800 relative group">
-                    <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=500&q=80" 
-                         alt="Corte Degradê Fade" 
-                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="rounded-xl overflow-hidden aspect-square border border-ebony-800 relative group">
+                    <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=500&q=80"
+                         alt="Corte Degradê Fade"
+                         loading="lazy"
+                         width="500"
+                         height="500"
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
-                <div class="rounded-xl overflow-hidden aspect-square border border-slate-800 relative group">
-                    <img src="https://images.unsplash.com/photo-1593702295094-aea22597af65?auto=format&fit=crop&w=500&q=80" 
-                         alt="Finalização de Barba" 
-                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="rounded-xl overflow-hidden aspect-square border border-ebony-800 relative group">
+                    <img src="https://images.unsplash.com/photo-1593702295094-aea22597af65?auto=format&fit=crop&w=500&q=80"
+                         alt="Finalização de Barba"
+                         loading="lazy"
+                         width="500"
+                         height="500"
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
-                <div class="rounded-xl overflow-hidden aspect-square border border-slate-800 relative group">
-                    <img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=500&q=80" 
-                         alt="Corte Clássico Masculino" 
-                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="rounded-xl overflow-hidden aspect-square border border-ebony-800 relative group">
+                    <img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=500&q=80"
+                         alt="Corte Clássico Masculino"
+                         loading="lazy"
+                         width="500"
+                         height="500"
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
-                <div class="rounded-xl overflow-hidden aspect-square border border-slate-800 relative group">
-                    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=500&q=80" 
-                         alt="Ambiente Viking Blade" 
-                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="rounded-xl overflow-hidden aspect-square border border-ebony-800 relative group">
+                    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=500&q=80"
+                         alt="Ambiente Viking Blade"
+                         loading="lazy"
+                         width="500"
+                         height="500"
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
             </div>
         </div>
     </section>
 
     <!-- DIFERENCIAIS DO ESPAÇO -->
-    <section id="diferenciais" class="scroll-mt-20 py-16 px-4 bg-slate-900 border-t border-slate-800">
+    <section id="diferenciais" class="scroll-mt-20 py-16 px-4 sm:px-6 bg-ebony-900 border-t border-ebony-800">
         <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div class="p-4">
-                <i class="fa-solid fa-beer-mug-empty text-3xl text-amber-500 mb-3"></i>
-                <h4 class="font-bold text-white text-base mb-1">Chopp Gelado</h4>
-                <p class="text-xs text-slate-400">Cortesia em todos os combos</p>
+                <i class="fa-solid fa-beer-mug-empty text-2xl text-sand-100 mb-3"></i>
+                <h3 class="font-display font-bold text-sand-100 text-base mb-1">Chopp Gelado</h3>
+                <p class="text-xs text-sand-400">Cortesia em todos os combos</p>
             </div>
             <div class="p-4">
-                <i class="fa-solid fa-wifi text-3xl text-amber-500 mb-3"></i>
-                <h4 class="font-bold text-white text-base mb-1">Wi-Fi de Alta Velocidade</h4>
-                <p class="text-xs text-slate-400">Trabalhe enquanto aguarda</p>
+                <i class="fa-solid fa-wifi text-2xl text-sand-100 mb-3"></i>
+                <h3 class="font-display font-bold text-sand-100 text-base mb-1">Wi-Fi Rápido</h3>
+                <p class="text-xs text-sand-400">Trabalhe se precisar aguardar</p>
             </div>
             <div class="p-4">
-                <i class="fa-solid fa-snowflake text-3xl text-amber-500 mb-3"></i>
-                <h4 class="font-bold text-white text-base mb-1">Climatizado</h4>
-                <p class="text-xs text-slate-400">Ambiente 100% confortável</p>
+                <i class="fa-solid fa-snowflake text-2xl text-sand-100 mb-3"></i>
+                <h3 class="font-display font-bold text-sand-100 text-base mb-1">Climatizado</h3>
+                <p class="text-xs text-sand-400">Conforto térmico o ano todo</p>
             </div>
             <div class="p-4">
-                <i class="fa-solid fa-clock text-3xl text-amber-500 mb-3"></i>
-                <h4 class="font-bold text-white text-base mb-1">Sem Espera</h4>
-                <p class="text-xs text-slate-400">Atendimento com hora marcada</p>
+                <i class="fa-solid fa-clock text-2xl text-sand-100 mb-3"></i>
+                <h3 class="font-display font-bold text-sand-100 text-base mb-1">Sem Espera</h3>
+                <p class="text-xs text-sand-400">Atendimento com hora marcada</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AVALIAÇÕES DE CLIENTES -->
+    <section id="avaliacoes" class="scroll-mt-20 py-20 px-4 sm:px-6 bg-ebony-950 border-t border-ebony-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-xs uppercase tracking-[0.2em] text-bronze-400 font-bold mb-2 block">4.9 ★ no Google</span>
+                <h2 class="font-display text-3xl font-extrabold text-sand-100 tracking-tight">O que dizem por aqui</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <blockquote class="bg-ebony-900 border border-ebony-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <p class="text-sm text-sand-300 leading-relaxed mb-5">
+                        "Agendei pelo site em 30 segundos, cheguei na hora exata e não esperei nada. O degradê do Erik ficou impecável."
+                    </p>
+                    <footer class="text-xs text-sand-400 font-semibold">Rafael Mendes • Corte Fade</footer>
+                </blockquote>
+                <blockquote class="bg-ebony-900 border border-ebony-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <p class="text-sm text-sand-300 leading-relaxed mb-5">
+                        "A barboterapia com toalha quente do Ragnar vale cada centavo. Ambiente limpo, som bom e chopp gelado de verdade."
+                    </p>
+                    <footer class="text-xs text-sand-400 font-semibold">Lucas Tavares • Combo Viking</footer>
+                </blockquote>
+                <blockquote class="bg-ebony-900 border border-ebony-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <p class="text-sm text-sand-300 leading-relaxed mb-5">
+                        "Finalmente uma barbearia no centro que respeita o horário marcado. Saio do trabalho e resolvo tudo rápido."
+                    </p>
+                    <footer class="text-xs text-sand-400 font-semibold">Gustavo Henrique • Corte e Barba</footer>
+                </blockquote>
             </div>
         </div>
     </section>
 
     <!-- LOCALIZAÇÃO E CONTATO -->
-    <section id="contato" class="scroll-mt-20 py-20 px-4 bg-slate-950 border-t border-slate-800">
+    <section id="contato" class="scroll-mt-20 py-20 px-4 sm:px-6 bg-ebony-900 border-t border-ebony-800">
         <div class="max-w-4xl mx-auto">
             <div class="text-center mb-12">
-                <span class="text-xs uppercase tracking-widest text-amber-500 font-bold mb-2 block">Venha Nos Visitar</span>
-                <h2 class="text-3xl font-extrabold text-white">Localização & Contato</h2>
+                <span class="text-xs uppercase tracking-[0.2em] text-bronze-400 font-bold mb-2 block">Venha Nos Visitar</span>
+                <h2 class="font-display text-3xl font-extrabold text-sand-100 tracking-tight">Localização &amp; Horários</h2>
             </div>
 
-            <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 flex flex-col md:flex-row items-center justify-between gap-8">
-                <div class="space-y-4">
+            <div class="bg-ebony-950 p-8 rounded-2xl border border-ebony-800 flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="space-y-5">
                     <div class="flex items-start gap-4">
-                        <div class="w-10 h-10 rounded-lg bg-amber-500/10 text-amber-500 flex items-center justify-center shrink-0 mt-1">
-                            <i class="fa-solid fa-location-dot text-lg"></i>
+                        <div class="w-10 h-10 rounded-lg bg-ebony-800 text-sand-100 border border-ebony-700 flex items-center justify-center shrink-0 mt-1">
+                            <i class="fa-solid fa-location-dot text-base"></i>
                         </div>
                         <div>
-                            <h4 class="font-bold text-white">Endereço</h4>
-                            <p class="text-sm text-slate-400">Av. Principal dos Nobres, 450 - Centro</p>
-                            <p class="text-xs text-slate-500 mt-1">Estacionamento conveniado no local</p>
+                            <h3 class="font-display font-bold text-sand-100">Endereço</h3>
+                            <p class="text-sm text-sand-300">Av. Principal dos Nobres, 450 - Centro</p>
+                            <p class="text-xs text-sand-500 mt-1">Estacionamento conveniado no local</p>
                         </div>
                     </div>
 
                     <div class="flex items-start gap-4">
-                        <div class="w-10 h-10 rounded-lg bg-amber-500/10 text-amber-500 flex items-center justify-center shrink-0 mt-1">
-                            <i class="fa-regular fa-clock text-lg"></i>
+                        <div class="w-10 h-10 rounded-lg bg-ebony-800 text-sand-100 border border-ebony-700 flex items-center justify-center shrink-0 mt-1">
+                            <i class="fa-regular fa-clock text-base"></i>
                         </div>
                         <div>
-                            <h4 class="font-bold text-white">Horários de Funcionamento</h4>
-                            <p class="text-sm text-slate-400">Terça a Sexta: 09:00 às 20:00</p>
-                            <p class="text-sm text-slate-400">Sábado: 08:30 às 19:00 (Domingo e Segunda fechado)</p>
+                            <h3 class="font-display font-bold text-sand-100">Horários de Funcionamento</h3>
+                            <p class="text-sm text-sand-300">Terça a Sexta: 09:00 às 20:00</p>
+                            <p class="text-sm text-sand-300">Sábado: 08:30 às 19:00 (Domingo e Segunda fechado)</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="w-full md:w-auto flex flex-col gap-3 shrink-0">
-                    <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" 
-                       class="px-6 py-3.5 bg-slate-800 hover:bg-slate-700 text-slate-100 font-bold rounded-xl text-sm transition flex items-center justify-center gap-2 border border-slate-700">
-                        <i class="fa-solid fa-map-location-dot text-amber-500"></i> Abrir no Google Maps
+                    <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer"
+                       class="px-6 py-3.5 bg-ebony-800 hover:bg-ebony-700 text-sand-100 font-bold rounded-xl text-sm transition flex items-center justify-center gap-2 border border-ebony-700">
+                        <i class="fa-solid fa-map-location-dot text-sand-300"></i> Abrir no Google Maps
                     </a>
-                    <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener noreferrer" 
-                       class="px-6 py-3.5 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold rounded-xl text-sm transition flex items-center justify-center gap-2">
+                    <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer"
+                       class="px-6 py-3.5 bg-hornet-500 hover:bg-hornet-600 text-ebony-900 font-extrabold rounded-xl text-sm transition flex items-center justify-center gap-2">
                         <i class="fa-brands fa-whatsapp text-base"></i> Conversar no WhatsApp
                     </a>
                 </div>
@@ -357,103 +576,99 @@
     </section>
 
     <!-- RODAPÉ -->
-    <footer class="pt-12 pb-24 bg-slate-950 border-t border-slate-900 text-center text-slate-500 text-xs">
+    <footer class="pt-12 pb-24 bg-ebony-950 border-t border-ebony-800 text-center text-sand-500 text-xs">
         <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-6">
             <div class="flex items-center gap-2">
-                <span class="font-black tracking-wider text-slate-300 uppercase">VIKING BLADE</span>
+                <span class="font-display font-black tracking-wider text-sand-100 uppercase">VIKING BLADE</span>
                 <span>• Barber Club</span>
             </div>
-            <div class="flex items-center gap-6 text-lg text-slate-400">
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="hover:text-amber-500 transition" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener noreferrer" class="hover:text-amber-500 transition" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <div class="flex items-center gap-6 text-lg text-sand-400">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="hover:text-sand-100 transition" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener noreferrer" class="hover:text-sand-100 transition" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
             </div>
             <p>© 2026 Viking Blade Barber. Todos os direitos reservados.</p>
         </div>
-        <p class="mt-3 text-center text-[11px] tracking-[0.18em] uppercase text-slate-400 font-medium">
-            Projeto Conceitual • Design e Desenvolvimento por <a href="https://oppikoferstudioweb.vercel.app" target="_blank" rel="noopener noreferrer" class="text-amber-500 font-semibold hover:underline">Oppikofer • Studio Web</a>.
+        <p class="mt-4 text-center text-[11px] tracking-[0.18em] uppercase text-sand-400 font-medium">
+            Projeto Conceitual • Design e Desenvolvimento por <a href="https://oppikoferstudioweb.com.br" target="_blank" rel="noopener noreferrer" class="text-sand-100 font-semibold hover:underline">Oppikofer • Studio Web</a>.
         </p>
     </footer>
 
-    <!-- WIDGET DE PRÉ-AGENDAMENTO INTELIGENTE -->
+    <!-- WIDGET DE PRÉ-AGENDAMENTO -->
     <div class="fixed bottom-5 right-5 z-50 flex items-center">
-        <!-- Pílula de chamada visual (visível no desktop) -->
-        <button onclick="toggleChat(true)" class="hidden sm:inline-flex items-center gap-2 mr-3 px-3.5 py-2 rounded-full bg-slate-900/95 text-amber-400 text-xs font-bold border border-amber-500/30 shadow-xl backdrop-blur-md hover:bg-slate-800 hover:border-amber-400 transition cursor-pointer active:scale-95">
-            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <!-- Pílula de chamada visual (desktop) -->
+        <button type="button" onclick="toggleChat(true)" class="hidden sm:inline-flex items-center gap-2 mr-3 px-4 py-2 rounded-full bg-ebony-900/95 text-sand-100 text-xs font-bold border border-ebony-700 shadow-xl backdrop-blur-md hover:border-hornet-500 transition cursor-pointer active:scale-95">
+            <span class="w-2 h-2 rounded-full bg-hornet-500"></span>
             <span>Agendamento Rápido</span>
-            <i class="fa-solid fa-scissors text-[11px]"></i>
+            <i class="fa-solid fa-scissors text-[11px] text-hornet-500"></i>
         </button>
 
-        <!-- Botão Redondo com Ícone de Tesoura Dourada -->
-        <button id="chatToggleBtn" onclick="toggleChat()" aria-label="Abrir Agendamento" class="relative bg-gradient-to-br from-amber-400 via-amber-500 to-amber-600 hover:from-amber-300 hover:to-amber-500 text-slate-950 w-14 h-14 rounded-full flex items-center justify-center text-xl shadow-2xl transition transform hover:scale-105 active:scale-95 cursor-pointer border border-amber-300/40">
+        <!-- Botão Redondo Principal -->
+        <button id="chatToggleBtn" type="button" onclick="toggleChat()" aria-label="Abrir Agendamento" class="relative bg-hornet-500 hover:bg-hornet-600 text-ebony-900 w-14 h-14 rounded-full flex items-center justify-center text-xl shadow-2xl shadow-black/50 transition transform hover:scale-105 active:scale-95 cursor-pointer">
             <i id="chatToggleIcon" class="fa-solid fa-scissors"></i>
-            <span class="absolute top-0 right-0 h-3.5 w-3.5 rounded-full bg-emerald-500 border-2 border-slate-950"></span>
         </button>
 
         <!-- Caixa de Conversa / Pré-Agendamento -->
-        <div id="chatBox" class="hidden flex-col bg-slate-900 border border-slate-700/80 w-[calc(100vw-2.5rem)] max-w-[360px] sm:w-[370px] sm:max-w-none rounded-2xl shadow-2xl overflow-hidden absolute bottom-16 right-0 max-h-[min(80vh,560px)]">
+        <div id="chatBox" class="hidden flex-col bg-ebony-900 border border-ebony-700 w-[calc(100vw-2.5rem)] max-w-[360px] sm:w-[375px] sm:max-w-none rounded-2xl shadow-2xl shadow-black/70 overflow-hidden absolute bottom-16 right-0 max-h-[min(80vh,560px)]">
             <!-- Topo do Chat -->
-            <div class="bg-slate-950 p-4 border-b border-slate-800 flex items-center justify-between">
+            <div class="bg-ebony-950 p-4 border-b border-ebony-800 flex items-center justify-between">
                 <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 text-slate-950 flex items-center justify-center font-black text-lg shadow-md shadow-amber-500/20">
+                    <div class="w-10 h-10 rounded-xl bg-hornet-500 text-ebony-900 flex items-center justify-center font-black text-base">
                         <i class="fa-solid fa-scissors"></i>
                     </div>
                     <div>
-                        <div class="text-sm font-extrabold text-white leading-tight flex items-center gap-1.5">
+                        <div class="text-sm font-extrabold text-sand-100 leading-tight flex items-center gap-1.5">
                             <span>Recepção Viking</span>
-                            <span class="text-[9px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-400 border border-amber-500/30">VIP</span>
+                            <span class="text-[9px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-ebony-800 text-sand-300 border border-ebony-700">Direto</span>
                         </div>
-                        <div class="text-[10px] text-emerald-400 flex items-center gap-1 mt-0.5">
-                            <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 inline-block animate-pulse"></span> Agenda Aberta • Sem Filas
+                        <div class="text-[11px] text-sand-400 flex items-center gap-1.5 mt-0.5">
+                            <span class="h-1.5 w-1.5 rounded-full bg-hornet-500 inline-block"></span> Agenda Aberta • Sem Filas
                         </div>
                     </div>
                 </div>
                 <div class="flex items-center gap-1">
-                    <button onclick="recomecarAgendamento()" title="Reiniciar agendamento" class="text-slate-400 hover:text-amber-400 p-1.5 rounded-lg hover:bg-slate-800 transition cursor-pointer text-xs">
+                    <button type="button" onclick="recomecarAgendamento()" title="Reiniciar agendamento" aria-label="Reiniciar agendamento" class="text-sand-400 hover:text-sand-100 p-1.5 rounded-lg hover:bg-ebony-800 transition cursor-pointer text-xs">
                         <i class="fa-solid fa-rotate-right"></i>
                     </button>
-                    <button onclick="toggleChat(false)" aria-label="Fechar" class="text-slate-400 hover:text-white p-1.5 rounded-lg hover:bg-slate-800 transition cursor-pointer">
+                    <button type="button" onclick="toggleChat(false)" aria-label="Fechar" class="text-sand-400 hover:text-sand-100 p-1.5 rounded-lg hover:bg-ebony-800 transition cursor-pointer">
                         <i class="fa-solid fa-xmark text-base"></i>
                     </button>
                 </div>
             </div>
 
-            <!-- Barra de Progresso / Navegação de Etapas Clicável -->
-            <div id="chatProgressBar" class="bg-slate-950/90 px-3 py-1.5 border-b border-slate-800 flex items-center justify-between text-[10px] text-slate-400 select-none">
-                <button id="step-servico" class="transition flex items-center gap-1 font-medium">Serviço</button>
-                <i class="fa-solid fa-chevron-right text-[7px] text-slate-700"></i>
-                <button id="step-barbeiro" class="transition flex items-center gap-1 font-medium">Barbeiro</button>
-                <i class="fa-solid fa-chevron-right text-[7px] text-slate-700"></i>
-                <button id="step-data" class="transition flex items-center gap-1 font-medium">Data/Hora</button>
-                <i class="fa-solid fa-chevron-right text-[7px] text-slate-700"></i>
-                <button id="step-confirmar" class="transition flex items-center gap-1 font-medium">Resumo</button>
+            <!-- Barra de Progresso / Navegação Clicável -->
+            <div id="chatProgressBar" class="bg-ebony-950/90 px-3 py-2 border-b border-ebony-800 flex items-center justify-between text-[10px] text-sand-400 select-none">
+                <button type="button" id="step-servico" class="transition flex items-center gap-1 font-medium">Serviço</button>
+                <i class="fa-solid fa-chevron-right text-[7px] text-ebony-700"></i>
+                <button type="button" id="step-barbeiro" class="transition flex items-center gap-1 font-medium">Barbeiro</button>
+                <i class="fa-solid fa-chevron-right text-[7px] text-ebony-700"></i>
+                <button type="button" id="step-data" class="transition flex items-center gap-1 font-medium">Data/Hora</button>
+                <i class="fa-solid fa-chevron-right text-[7px] text-ebony-700"></i>
+                <button type="button" id="step-confirmar" class="transition flex items-center gap-1 font-medium">Resumo</button>
             </div>
 
             <!-- Corpo de Mensagens -->
-            <div id="chatMessages" data-lenis-prevent class="p-4 space-y-3 max-h-80 overflow-y-auto text-xs">
-                <!-- Mensagens inseridas via script -->
-            </div>
+            <div id="chatMessages" data-lenis-prevent class="p-4 space-y-3 max-h-80 overflow-y-auto text-xs"></div>
 
             <!-- Botões de Opção Dinâmicos / Input -->
-            <div id="chatOptions" class="p-3 bg-slate-950/95 border-t border-slate-800 flex flex-col gap-2">
-                <!-- Opções inseridas via script -->
-            </div>
+            <div id="chatOptions" class="p-3 bg-ebony-950 border-t border-ebony-800 flex flex-col gap-2"></div>
         </div>
     </div>
 
-    <!-- SCRIPT DE PRÉ-AGENDAMENTO INTELIGENTE EM ETAPAS (100% FLUIDO & SEM BANCO DE DADOS) -->
+    <!-- SCRIPT DE PRÉ-AGENDAMENTO -->
     <script>
-        // Estado do Pré-Agendamento
         let agendamento = {
             servico: '',
             valor: 0,
             barbeiro: '',
             dia: '',
+            isSabado: false,
             turno: '',
             nome: ''
         };
 
         const NUMERO_WHATSAPP = '5511999999999';
         let chatStepTimer = null;
+        let ultimoTextoComanda = '';
 
         function escapeHtml(str) {
             return String(str ?? '')
@@ -464,30 +679,37 @@
                 .replace(/'/g, '&#39;');
         }
 
-        function agendarEtapa(fn, delay = 350) {
+        function agendarEtapa(fn, delay = 280) {
             clearTimeout(chatStepTimer);
             const opt = document.getElementById('chatOptions');
-            if (opt) opt.innerHTML = `<div class="text-center text-[11px] text-slate-500 py-2">Carregando...</div>`;
+            if (opt) opt.innerHTML = `<div class="text-center text-[11px] text-sand-400 py-2">Carregando...</div>`;
             chatStepTimer = setTimeout(fn, delay);
         }
 
         function toggleChat(forceState) {
             const chat = document.getElementById('chatBox');
             const icon = document.getElementById('chatToggleIcon');
-            const shouldOpen = forceState !== undefined ? forceState : chat.classList.contains('hidden');
+            const isCurrentlyOpen = chat.classList.contains('is-open');
+            const shouldOpen = forceState !== undefined ? forceState : !isCurrentlyOpen;
 
             if (shouldOpen) {
                 chat.classList.remove('hidden');
                 chat.classList.add('flex');
+                requestAnimationFrame(() => chat.classList.add('is-open'));
                 if (icon) icon.className = "fa-solid fa-chevron-down text-base";
-                // Se o chat estiver vazio, inicia a saudação inicial
+
                 const messages = document.getElementById('chatMessages');
                 if (messages.children.length === 0) {
                     iniciarConversaPadrao();
                 }
             } else {
-                chat.classList.add('hidden');
-                chat.classList.remove('flex');
+                chat.classList.remove('is-open');
+                setTimeout(() => {
+                    if (!chat.classList.contains('is-open')) {
+                        chat.classList.add('hidden');
+                        chat.classList.remove('flex');
+                    }
+                }, 220);
                 if (icon) icon.className = "fa-solid fa-scissors text-xl";
             }
         }
@@ -496,12 +718,12 @@
             const chatMessages = document.getElementById('chatMessages');
             const msg = document.createElement('div');
             if (step) msg.setAttribute('data-step', step);
-            
+
             if (tipo === 'user') {
-                msg.className = "bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 font-bold p-3 rounded-xl rounded-tr-none ml-auto max-w-[85%] shadow-md text-xs";
+                msg.className = "bg-hornet-500 text-ebony-900 font-bold p-3 rounded-xl rounded-tr-none ml-auto max-w-[85%] text-xs";
                 msg.textContent = conteudo;
             } else {
-                msg.className = "bg-slate-800/95 p-3 rounded-xl rounded-tl-none border border-slate-700/80 text-slate-200 max-w-[90%] shadow-sm leading-relaxed text-xs";
+                msg.className = "bg-ebony-800 p-3 rounded-xl rounded-tl-none border border-ebony-700 text-sand-100 max-w-[90%] leading-relaxed text-xs";
                 msg.innerHTML = conteudo;
             }
 
@@ -509,7 +731,6 @@
             chatMessages.scrollTop = chatMessages.scrollHeight;
         }
 
-        // Barra de progresso interativa no topo do chat (passos clicáveis para voltar)
         function atualizarProgressBar(etapa) {
             const steps = [
                 { id: 'step-servico', label: 'Serviço', action: () => voltarParaServicos() },
@@ -533,17 +754,17 @@
                 if (!el) return;
 
                 if (idx < currentIndex) {
-                    el.className = "text-emerald-400 hover:text-emerald-300 font-semibold cursor-pointer transition flex items-center gap-1";
-                    el.innerHTML = `<i class="fa-solid fa-check text-[8px]"></i> ${s.label}`;
+                    el.className = "text-sand-100 hover:text-hornet-500 font-semibold cursor-pointer transition flex items-center gap-1";
+                    el.innerHTML = `<i class="fa-solid fa-check text-[8px] text-hornet-500"></i> ${s.label}`;
                     el.onclick = s.action;
                     el.title = `Clique para alterar ${s.label}`;
                 } else if (idx === currentIndex) {
-                    el.className = "text-amber-400 font-bold border-b border-amber-400 pb-0.5 flex items-center gap-1 cursor-default";
-                    el.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span> ${s.label}`;
+                    el.className = "text-hornet-500 font-bold border-b border-hornet-500 pb-0.5 flex items-center gap-1 cursor-default";
+                    el.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-hornet-500"></span> ${s.label}`;
                     el.onclick = null;
                     el.title = `Etapa atual: ${s.label}`;
                 } else {
-                    el.className = "text-slate-600 font-normal cursor-not-allowed";
+                    el.className = "text-sand-500 font-normal cursor-not-allowed";
                     el.innerHTML = s.label;
                     el.onclick = null;
                     el.title = '';
@@ -551,20 +772,18 @@
             });
         }
 
-        // Remove do chat histórico de mensagens das etapas posteriores ao voltar
         function limparMensagensApos(step) {
             const chatMessages = document.getElementById('chatMessages');
             const stepsToRemove = {
                 'servico': ['servico-escolhido', 'barbeiro-pergunta', 'barbeiro-escolhido', 'dia-pergunta', 'dia-escolhido', 'turno-pergunta', 'turno-escolhido', 'nome-pergunta', 'nome-escolhido', 'ticket'],
                 'barbeiro': ['barbeiro-escolhido', 'dia-pergunta', 'dia-escolhido', 'turno-pergunta', 'turno-escolhido', 'nome-pergunta', 'nome-escolhido', 'ticket'],
                 'dia': ['dia-escolhido', 'turno-pergunta', 'turno-escolhido', 'nome-pergunta', 'nome-escolhido', 'ticket'],
-                'turno': ['turno-escolhido', 'nome-pergunta', 'nome-escolhido', 'ticket'],
+                'turno': ['turno-escolhido', 'nome-pergunta', 'nome-escolhido', 'ticket']
             };
 
             const targetSteps = stepsToRemove[step] || [];
             targetSteps.forEach(s => {
-                const els = chatMessages.querySelectorAll(`[data-step="${s}"]`);
-                els.forEach(el => el.remove());
+                chatMessages.querySelectorAll(`[data-step="${s}"]`).forEach(el => el.remove());
             });
         }
 
@@ -592,6 +811,7 @@
             clearTimeout(chatStepTimer);
             limparMensagensApos('dia');
             agendamento.dia = '';
+            agendamento.isSabado = false;
             mostrarOpcoesDia();
         }
 
@@ -602,38 +822,35 @@
             mostrarOpcoesTurno();
         }
 
-        // Abre o chat a partir do botão principal da Navbar ou do Hero
         function abrirAgendamentoGeral() {
             toggleChat(true);
             recomecarAgendamento();
         }
 
-        // Inicia com um serviço pré-selecionado (vindo direto de um card de serviço)
         function iniciarAgendamento(servico, valor) {
             clearTimeout(chatStepTimer);
             toggleChat(true);
             const chatMessages = document.getElementById('chatMessages');
             chatMessages.innerHTML = '';
-            
-            agendamento = { servico, valor, barbeiro: '', dia: '', turno: '', nome: '' };
 
-            adicionarMensagem(`Fala, guerreiro! Vi que você se interessou pelo <b>${escapeHtml(servico)}</b> (R$ ${valor},00).`, 'bot', 'card-intro');
+            agendamento = { servico, valor, barbeiro: '', dia: '', isSabado: false, turno: '', nome: '' };
+
+            adicionarMensagem(`Beleza! Você selecionou <b>${escapeHtml(servico)}</b> (R$ ${valor},00).`, 'bot', 'card-intro');
             atualizarProgressBar('barbeiro');
-            
+
             agendarEtapa(() => {
-                adicionarMensagem(`Com qual dos nossos barbeiros você prefere agendar seu horário?`, 'bot', 'barbeiro-pergunta');
+                adicionarMensagem(`Com qual dos nossos barbeiros você prefere agendar?`, 'bot', 'barbeiro-pergunta');
                 mostrarOpcoesBarbeiro();
-            }, 400);
+            }, 300);
         }
 
-        // Fluxo padrão caso o usuário abra direto pelo botão flutuante
         function iniciarConversaPadrao() {
             clearTimeout(chatStepTimer);
             const chatMessages = document.getElementById('chatMessages');
             chatMessages.innerHTML = '';
-            agendamento = { servico: '', valor: 0, barbeiro: '', dia: '', turno: '', nome: '' };
+            agendamento = { servico: '', valor: 0, barbeiro: '', dia: '', isSabado: false, turno: '', nome: '' };
 
-            adicionarMensagem(`Fala, guerreiro! Bem-vindo à <b>Viking Blade</b>. Escolha o serviço que você deseja agendar hoje:`, 'bot', 'intro');
+            adicionarMensagem(`Bem-vindo à <b>Viking Blade</b>. Escolha o serviço que deseja agendar:`, 'bot', 'intro');
             mostrarOpcoesServicos();
         }
 
@@ -641,23 +858,23 @@
             iniciarConversaPadrao();
         }
 
-        // ETAPA 1: ESCOLHER SERVIÇO
+        // ETAPA 1: SERVIÇO (com classe group para contraste correto no hover)
         function mostrarOpcoesServicos() {
             atualizarProgressBar('servico');
             const opt = document.getElementById('chatOptions');
             opt.innerHTML = `
                 <div class="grid grid-cols-1 gap-1.5 w-full">
-                    <button onclick="selecionarServico('Corte Viking Clássico / Fade', 50)" class="text-left text-xs bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-slate-200 px-3 py-2 rounded-xl border border-slate-700 transition flex items-center justify-between font-medium cursor-pointer">
-                        <span>✂️ Corte Clássico / Fade</span>
-                        <strong class="font-bold text-amber-400 group-hover:text-slate-950">R$ 50</strong>
+                    <button type="button" onclick="selecionarServico('Corte Viking Clássico / Fade', 50)" class="group text-left text-xs bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 px-3 py-2.5 rounded-xl border border-ebony-700 transition flex items-center justify-between font-medium cursor-pointer">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-scissors text-sand-400 group-hover:text-ebony-900"></i> Corte Clássico / Fade</span>
+                        <strong class="font-extrabold text-hornet-500 group-hover:text-ebony-900 tabular-nums">R$ 50</strong>
                     </button>
-                    <button onclick="selecionarServico('Barba Terapia Completa', 40)" class="text-left text-xs bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-slate-200 px-3 py-2 rounded-xl border border-slate-700 transition flex items-center justify-between font-medium cursor-pointer">
-                        <span>🪒 Barba Terapia c/ Toalha</span>
-                        <strong class="font-bold text-amber-400">R$ 40</strong>
+                    <button type="button" onclick="selecionarServico('Barba Terapia Completa', 40)" class="group text-left text-xs bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 px-3 py-2.5 rounded-xl border border-ebony-700 transition flex items-center justify-between font-medium cursor-pointer">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-fire-flame-curved text-sand-400 group-hover:text-ebony-900"></i> Barba Terapia c/ Toalha</span>
+                        <strong class="font-extrabold text-hornet-500 group-hover:text-ebony-900 tabular-nums">R$ 40</strong>
                     </button>
-                    <button onclick="selecionarServico('Combo Viking Blade (Corte + Barba + Chopp)', 80)" class="text-left text-xs bg-gradient-to-r from-amber-500/20 via-slate-800 to-slate-800 hover:from-amber-500 hover:to-amber-600 hover:text-slate-950 text-slate-200 px-3 py-2 rounded-xl border border-amber-500/40 transition flex items-center justify-between font-medium cursor-pointer">
-                        <span>👑 Combo VIP (+ 1 Chopp)</span>
-                        <strong class="font-bold text-amber-400">R$ 80</strong>
+                    <button type="button" onclick="selecionarServico('Combo Viking Blade (Corte + Barba + Chopp)', 80)" class="group text-left text-xs bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 px-3 py-2.5 rounded-xl border border-ebony-700 transition flex items-center justify-between font-medium cursor-pointer">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-crown text-hornet-500 group-hover:text-ebony-900"></i> Combo VIP (+ 1 Chopp)</span>
+                        <strong class="font-extrabold text-hornet-500 group-hover:text-ebony-900 tabular-nums">R$ 80</strong>
                     </button>
                 </div>
             `;
@@ -670,32 +887,32 @@
             atualizarProgressBar('barbeiro');
 
             agendarEtapa(() => {
-                adicionarMensagem(`Excelente escolha! Com qual dos nossos barbeiros você prefere agendar?`, 'bot', 'barbeiro-pergunta');
+                adicionarMensagem(`Boa escolha. Com qual barbeiro você prefere o atendimento?`, 'bot', 'barbeiro-pergunta');
                 mostrarOpcoesBarbeiro();
-            }, 350);
+            });
         }
 
-        // ETAPA 2: ESCOLHER BARBEIRO
+        // ETAPA 2: BARBEIRO
         function mostrarOpcoesBarbeiro() {
             atualizarProgressBar('barbeiro');
             const opt = document.getElementById('chatOptions');
             opt.innerHTML = `
                 <div class="flex flex-col gap-1.5 w-full">
-                    <button onclick="selecionarBarbeiro('⚡ Qualquer Barbeiro Disponível')" class="text-left text-xs bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-slate-200 px-3 py-2 rounded-xl border border-slate-700 transition font-medium flex items-center justify-between cursor-pointer">
-                        <span>⚡ Qualquer Barbeiro</span>
-                        <span class="text-[10px] text-emerald-400 font-bold">Mais rápido</span>
+                    <button type="button" onclick="selecionarBarbeiro('Qualquer Barbeiro Disponível')" class="group text-left text-xs bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 px-3 py-2.5 rounded-xl border border-ebony-700 transition font-medium flex items-center justify-between cursor-pointer">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-bolt text-hornet-500 group-hover:text-ebony-900"></i> Qualquer Barbeiro</span>
+                        <span class="text-[10px] text-sand-300 group-hover:text-ebony-900 font-bold">Mais rápido</span>
                     </button>
-                    <button onclick="selecionarBarbeiro('🧔 Erik Machado (Fade & Tesoura)')" class="text-left text-xs bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-slate-200 px-3 py-2 rounded-xl border border-slate-700 transition font-medium flex items-center justify-between cursor-pointer">
-                        <span>🧔 Erik Machado</span>
-                        <span class="text-[10px] text-slate-400">Fade & Tesoura</span>
+                    <button type="button" onclick="selecionarBarbeiro('Erik Machado (Fade & Tesoura)')" class="group text-left text-xs bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 px-3 py-2.5 rounded-xl border border-ebony-700 transition font-medium flex items-center justify-between cursor-pointer">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-user text-sand-400 group-hover:text-ebony-900"></i> Erik Machado</span>
+                        <span class="text-[10px] text-sand-400 group-hover:text-ebony-900">Fade &amp; Tesoura</span>
                     </button>
-                    <button onclick="selecionarBarbeiro('🪒 Ragnar (Mestre da Barba)')" class="text-left text-xs bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-slate-200 px-3 py-2 rounded-xl border border-slate-700 transition font-medium flex items-center justify-between cursor-pointer">
-                        <span>🪒 Ragnar</span>
-                        <span class="text-[10px] text-slate-400">Mestre da Barba</span>
+                    <button type="button" onclick="selecionarBarbeiro('Ragnar (Mestre da Barba)')" class="group text-left text-xs bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 px-3 py-2.5 rounded-xl border border-ebony-700 transition font-medium flex items-center justify-between cursor-pointer">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-user text-sand-400 group-hover:text-ebony-900"></i> Ragnar</span>
+                        <span class="text-[10px] text-sand-400 group-hover:text-ebony-900">Mestre da Barba</span>
                     </button>
                 </div>
-                <button onclick="voltarParaServicos()" class="w-full text-center text-[11px] text-slate-400 hover:text-amber-400 py-1 transition flex items-center justify-center gap-1.5 cursor-pointer">
-                    <i class="fa-solid fa-arrow-left text-[9px]"></i> Voltar e escolher outro serviço
+                <button type="button" onclick="voltarParaServicos()" class="w-full text-center text-[11px] text-sand-400 hover:text-sand-100 py-1 transition flex items-center justify-center gap-1.5 cursor-pointer">
+                    <i class="fa-solid fa-arrow-left text-[9px]"></i> Voltar para serviços
                 </button>
             `;
         }
@@ -706,65 +923,95 @@
             atualizarProgressBar('dia');
 
             agendarEtapa(() => {
-                adicionarMensagem(`Perfeito! Para qual dia você prefere o seu atendimento?`, 'bot', 'dia-pergunta');
+                adicionarMensagem(`Para qual dia você prefere? (Atendemos de Terça a Sábado)`, 'bot', 'dia-pergunta');
                 mostrarOpcoesDia();
-            }, 350);
+            });
         }
 
-        // ETAPA 3A: ESCOLHER DIA
+        // ETAPA 3A: PRÓXIMOS 3 DIAS ÚTEIS REAIS (Terça a Sábado)
+        function gerarProximosDiasAbertos() {
+            const diasSemana = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+            const opcoes = [];
+            const hoje = new Date();
+
+            for (let i = 0; i < 10 && opcoes.length < 3; i++) {
+                const d = new Date(hoje);
+                d.setDate(hoje.getDate() + i);
+                const dow = d.getDay(); // 0=Dom, 1=Seg
+                if (dow === 0 || dow === 1) continue;
+
+                const dd = String(d.getDate()).padStart(2, '0');
+                const mm = String(d.getMonth() + 1).padStart(2, '0');
+                const prefixo = i === 0 ? 'Hoje' : (i === 1 ? 'Amanhã' : diasSemana[dow]);
+                const rotulo = i <= 1 ? `${prefixo} (${diasSemana[dow]} ${dd}/${mm})` : `${diasSemana[dow]} (${dd}/${mm})`;
+
+                opcoes.push({
+                    titulo: prefixo,
+                    sub: `${diasSemana[dow]} ${dd}/${mm}`,
+                    valor: rotulo,
+                    isSabado: dow === 6
+                });
+            }
+            return opcoes;
+        }
+
         function mostrarOpcoesDia() {
             atualizarProgressBar('dia');
+            const dias = gerarProximosDiasAbertos();
             const opt = document.getElementById('chatOptions');
+
+            const botoesHtml = dias.map(d => `
+                <button type="button" onclick="selecionarDia('${d.valor}', ${d.isSabado})" class="group text-center text-xs bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 px-2 py-2.5 rounded-xl border border-ebony-700 transition font-semibold cursor-pointer flex flex-col items-center">
+                    <span>${d.titulo}</span>
+                    <span class="text-[10px] text-sand-400 group-hover:text-ebony-900 font-normal mt-0.5 tabular-nums">${d.sub}</span>
+                </button>
+            `).join('');
+
             opt.innerHTML = `
-                <div class="grid grid-cols-3 gap-1.5 w-full">
-                    <button onclick="selecionarDia('Hoje')" class="text-center text-xs bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-slate-200 px-2 py-2.5 rounded-xl border border-slate-700 transition font-medium cursor-pointer">
-                        📅 Hoje
-                    </button>
-                    <button onclick="selecionarDia('Amanhã')" class="text-center text-xs bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-slate-200 px-2 py-2.5 rounded-xl border border-slate-700 transition font-medium cursor-pointer">
-                        📅 Amanhã
-                    </button>
-                    <button onclick="selecionarDia('Esta Semana')" class="text-center text-xs bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-slate-200 px-2 py-2.5 rounded-xl border border-slate-700 transition font-medium cursor-pointer">
-                        🗓️ Outro Dia
-                    </button>
-                </div>
-                <button onclick="voltarParaBarbeiro()" class="w-full text-center text-[11px] text-slate-400 hover:text-amber-400 py-1 transition flex items-center justify-center gap-1.5 cursor-pointer">
-                    <i class="fa-solid fa-arrow-left text-[9px]"></i> Voltar e trocar de barbeiro
+                <div class="grid grid-cols-3 gap-1.5 w-full">${botoesHtml}</div>
+                <button type="button" onclick="voltarParaBarbeiro()" class="w-full text-center text-[11px] text-sand-400 hover:text-sand-100 py-1 transition flex items-center justify-center gap-1.5 cursor-pointer">
+                    <i class="fa-solid fa-arrow-left text-[9px]"></i> Trocar de barbeiro
                 </button>
             `;
         }
 
-        function selecionarDia(dia) {
+        function selecionarDia(dia, isSabado) {
             agendamento.dia = dia;
+            agendamento.isSabado = Boolean(isSabado);
             adicionarMensagem(`Dia: ${dia}`, 'user', 'dia-escolhido');
             atualizarProgressBar('turno');
 
             agendarEtapa(() => {
                 adicionarMensagem(`Em qual turno você prefere ser atendido?`, 'bot', 'turno-pergunta');
                 mostrarOpcoesTurno();
-            }, 350);
+            });
         }
 
-        // ETAPA 3B: ESCOLHER TURNO
+        // ETAPA 3B: TURNO (respeita horário de Sábado até 19h)
         function mostrarOpcoesTurno() {
             atualizarProgressBar('turno');
             const opt = document.getElementById('chatOptions');
+            const manhaHorario = agendamento.isSabado ? '08h30 às 12h' : '09h às 12h';
+            const noiteHorario = agendamento.isSabado ? '17h às 19h' : '18h às 20h';
+            const noiteLabel = agendamento.isSabado ? 'Final da Tarde' : 'Noite';
+
             opt.innerHTML = `
                 <div class="flex flex-col gap-1.5 w-full">
-                    <button onclick="selecionarTurno('Manhã (09h às 12h)')" class="text-left text-xs bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-slate-200 px-3 py-2 rounded-xl border border-slate-700 transition font-medium flex items-center justify-between cursor-pointer">
-                        <span>☀️ Manhã</span>
-                        <span class="text-[10px] text-slate-400">09h às 12h</span>
+                    <button type="button" onclick="selecionarTurno('Manhã (${manhaHorario})')" class="group text-left text-xs bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 px-3 py-2.5 rounded-xl border border-ebony-700 transition font-medium flex items-center justify-between cursor-pointer">
+                        <span class="flex items-center gap-2"><i class="fa-regular fa-sun text-sand-400 group-hover:text-ebony-900"></i> Manhã</span>
+                        <span class="text-[10px] text-sand-400 group-hover:text-ebony-900 tabular-nums">${manhaHorario}</span>
                     </button>
-                    <button onclick="selecionarTurno('Tarde (13h às 18h)')" class="text-left text-xs bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-slate-200 px-3 py-2 rounded-xl border border-slate-700 transition font-medium flex items-center justify-between cursor-pointer">
-                        <span>🌤️ Tarde</span>
-                        <span class="text-[10px] text-slate-400">13h às 18h</span>
+                    <button type="button" onclick="selecionarTurno('Tarde (13h às 18h)')" class="group text-left text-xs bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 px-3 py-2.5 rounded-xl border border-ebony-700 transition font-medium flex items-center justify-between cursor-pointer">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-cloud-sun text-sand-400 group-hover:text-ebony-900"></i> Tarde</span>
+                        <span class="text-[10px] text-sand-400 group-hover:text-ebony-900 tabular-nums">13h às 18h</span>
                     </button>
-                    <button onclick="selecionarTurno('Noite (18h às 20h)')" class="text-left text-xs bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-slate-200 px-3 py-2 rounded-xl border border-slate-700 transition font-medium flex items-center justify-between cursor-pointer">
-                        <span>🌙 Noite</span>
-                        <span class="text-[10px] text-slate-400">18h às 20h</span>
+                    <button type="button" onclick="selecionarTurno('${noiteLabel} (${noiteHorario})')" class="group text-left text-xs bg-ebony-800 hover:bg-hornet-500 hover:text-ebony-900 text-sand-100 px-3 py-2.5 rounded-xl border border-ebony-700 transition font-medium flex items-center justify-between cursor-pointer">
+                        <span class="flex items-center gap-2"><i class="fa-regular fa-moon text-sand-400 group-hover:text-ebony-900"></i> ${noiteLabel}</span>
+                        <span class="text-[10px] text-sand-400 group-hover:text-ebony-900 tabular-nums">${noiteHorario}</span>
                     </button>
                 </div>
-                <button onclick="voltarParaDia()" class="w-full text-center text-[11px] text-slate-400 hover:text-amber-400 py-1 transition flex items-center justify-center gap-1.5 cursor-pointer">
-                    <i class="fa-solid fa-arrow-left text-[9px]"></i> Voltar e alterar o dia
+                <button type="button" onclick="voltarParaDia()" class="w-full text-center text-[11px] text-sand-400 hover:text-sand-100 py-1 transition flex items-center justify-center gap-1.5 cursor-pointer">
+                    <i class="fa-solid fa-arrow-left text-[9px]"></i> Alterar o dia
                 </button>
             `;
         }
@@ -775,33 +1022,33 @@
             atualizarProgressBar('nome');
 
             agendarEtapa(() => {
-                adicionarMensagem(`Quase pronto! Como podemos te chamar para registrar seu atendimento na recepção?`, 'bot', 'nome-pergunta');
+                adicionarMensagem(`Quase pronto! Qual é o seu nome para registrarmos na recepção?`, 'bot', 'nome-pergunta');
                 mostrarInputNome();
-            }, 350);
+            });
         }
 
-        // ETAPA 4: NOME DO CLIENTE
+        // ETAPA 4: NOME
         function mostrarInputNome() {
             atualizarProgressBar('nome');
             const opt = document.getElementById('chatOptions');
             opt.innerHTML = `
                 <div class="flex items-center gap-1.5 w-full">
-                    <input id="clienteNomeInput" type="text" placeholder="Digite seu nome..." 
-                           class="flex-1 bg-slate-800 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-500"
+                    <input id="clienteNomeInput" type="text" placeholder="Digite seu nome..."
+                           class="flex-1 bg-ebony-800 border border-ebony-700 rounded-xl px-3 py-2.5 text-xs text-sand-100 placeholder-sand-500 focus:outline-none focus:border-hornet-500"
                            onkeydown="if(event.key === 'Enter'){ event.preventDefault(); confirmarNome(); }">
-                    <button onclick="confirmarNome()" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-4 py-2.5 rounded-xl text-xs transition cursor-pointer flex items-center gap-1 shrink-0">
+                    <button type="button" onclick="confirmarNome()" class="bg-hornet-500 hover:bg-hornet-600 text-ebony-900 font-extrabold px-4 py-2.5 rounded-xl text-xs transition cursor-pointer flex items-center gap-1 shrink-0">
                         <span>Avançar</span>
                         <i class="fa-solid fa-arrow-right text-[10px]"></i>
                     </button>
                 </div>
-                <button onclick="voltarParaTurno()" class="w-full text-center text-[11px] text-slate-400 hover:text-amber-400 py-1 transition flex items-center justify-center gap-1.5 cursor-pointer">
-                    <i class="fa-solid fa-arrow-left text-[9px]"></i> Voltar e alterar o turno
+                <button type="button" onclick="voltarParaTurno()" class="w-full text-center text-[11px] text-sand-400 hover:text-sand-100 py-1 transition flex items-center justify-center gap-1.5 cursor-pointer">
+                    <i class="fa-solid fa-arrow-left text-[9px]"></i> Alterar o turno
                 </button>
             `;
             setTimeout(() => {
                 const input = document.getElementById('clienteNomeInput');
                 if (input) input.focus();
-            }, 100);
+            }, 80);
         }
 
         function confirmarNome() {
@@ -809,91 +1056,105 @@
             const nomeDigitado = input ? input.value.trim() : '';
             agendamento.nome = nomeDigitado || 'Cliente Viking';
 
-            adicionarMensagem(`Meu nome é: ${agendamento.nome}`, 'user', 'nome-escolhido');
+            adicionarMensagem(`Nome: ${agendamento.nome}`, 'user', 'nome-escolhido');
             atualizarProgressBar('ticket');
 
             agendarEtapa(() => {
                 mostrarTicketFinal();
-            }, 400);
+            }, 300);
         }
 
-        // ETAPA 5: RESUMO DO TICKET E BOTÃO WHATSAPP
+        // ETAPA 5: RESUMO + WHATSAPP + COPIAR COMANDA
         function mostrarTicketFinal() {
             atualizarProgressBar('ticket');
-            // Mini comanda formatada no chat
             const ticketHTML = `
-                <div class="bg-slate-950/95 border border-amber-500/40 rounded-xl p-3.5 text-xs text-slate-200 shadow-xl space-y-2">
-                    <div class="text-amber-400 font-black uppercase tracking-wider text-[11px] pb-1.5 border-b border-slate-800 flex items-center justify-between">
-                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-scissors text-amber-500"></i> PRÉ-RESERVA PRONTA</span>
-                        <span class="text-[9px] bg-emerald-500/20 text-emerald-400 px-1.5 py-0.5 rounded border border-emerald-500/30 font-bold">100% Grátis</span>
+                <div class="bg-ebony-950 border border-ebony-700 rounded-xl p-3.5 text-xs text-sand-100 space-y-2">
+                    <div class="text-hornet-500 font-extrabold uppercase tracking-wider text-[11px] pb-1.5 border-b border-ebony-800 flex items-center justify-between gap-2">
+                        <span class="flex items-center gap-1.5 whitespace-nowrap"><i class="fa-solid fa-scissors"></i> Pré-Reserva Pronta</span>
+                        <span class="text-[9px] bg-ebony-800 text-sand-300 px-1.5 py-0.5 rounded border border-ebony-700 font-bold whitespace-nowrap shrink-0">Sem custo</span>
                     </div>
                     <div class="space-y-1 text-[11px] leading-relaxed">
-                        <div><span class="text-slate-400">👤 Cliente:</span> <strong class="text-white">${escapeHtml(agendamento.nome)}</strong></div>
-                        <div><span class="text-slate-400">✂️ Serviço:</span> <strong class="text-amber-400">${escapeHtml(agendamento.servico)}</strong> <span class="text-slate-400 font-normal">(R$ ${agendamento.valor},00)</span></div>
-                        <div><span class="text-slate-400">🧔 Barbeiro:</span> <strong class="text-slate-100">${escapeHtml(agendamento.barbeiro)}</strong></div>
-                        <div><span class="text-slate-400">📅 Quando:</span> <strong class="text-white">${escapeHtml(agendamento.dia)} • ${escapeHtml(agendamento.turno)}</strong></div>
+                        <div><span class="text-sand-400">Cliente:</span> <strong class="text-sand-100">${escapeHtml(agendamento.nome)}</strong></div>
+                        <div><span class="text-sand-400">Serviço:</span> <strong class="text-hornet-500">${escapeHtml(agendamento.servico)}</strong> <span class="text-sand-400 font-normal tabular-nums">(R$ ${agendamento.valor},00)</span></div>
+                        <div><span class="text-sand-400">Barbeiro:</span> <strong class="text-sand-100">${escapeHtml(agendamento.barbeiro)}</strong></div>
+                        <div><span class="text-sand-400">Quando:</span> <strong class="text-sand-100">${escapeHtml(agendamento.dia)} • ${escapeHtml(agendamento.turno)}</strong></div>
                     </div>
                 </div>
-                <p class="mt-2 text-slate-300 text-[11px]">Clique abaixo para enviar essa comanda ao WhatsApp da barbearia e confirmar seu horário:</p>
+                <p class="mt-2 text-sand-300 text-[11px]">Envie a comanda pronta no WhatsApp para confirmarmos o horário exato:</p>
             `;
 
             adicionarMensagem(ticketHTML, 'bot', 'ticket');
 
-            // Mensagem formatada enviada ao WhatsApp
-            const textoWhatsApp = encodeURIComponent(
-`⚔️ *PRÉ-AGENDAMENTO • VIKING BLADE* ⚔️
+            ultimoTextoComanda =
+`*PRÉ-AGENDAMENTO • VIKING BLADE*
 ━━━━━━━━━━━━━━━━━━━━━━
-👤 *Cliente:* ${agendamento.nome}
-✂️ *Serviço:* ${agendamento.servico}
-💰 *Valor:* R$ ${agendamento.valor},00
-🧔 *Barbeiro:* ${agendamento.barbeiro}
-📅 *Data:* ${agendamento.dia}
-⏰ *Turno:* ${agendamento.turno}
+*Cliente:* ${agendamento.nome}
+*Serviço:* ${agendamento.servico}
+*Valor:* R$ ${agendamento.valor},00
+*Barbeiro:* ${agendamento.barbeiro}
+*Data:* ${agendamento.dia}
+*Turno:* ${agendamento.turno}
 ━━━━━━━━━━━━━━━━━━━━━━
-👉 _Olá! Fiz meu pré-agendamento pelo site e gostaria de confirmar o horário exato disponível._`
-            );
+Olá! Fiz meu pré-agendamento pelo site e gostaria de confirmar o horário disponível.`;
 
-            const linkWhatsApp = `https://wa.me/${NUMERO_WHATSAPP}?text=${textoWhatsApp}`;
+            const linkWhatsApp = `https://wa.me/${NUMERO_WHATSAPP}?text=${encodeURIComponent(ultimoTextoComanda)}`;
 
             const opt = document.getElementById('chatOptions');
             opt.innerHTML = `
-                <a href="${linkWhatsApp}" target="_blank" rel="noopener noreferrer" class="w-full text-center text-xs bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black px-4 py-3 rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20 active:scale-95">
-                    <i class="fa-brands fa-whatsapp text-base"></i> Confirmar Horário no WhatsApp
-                </a>
-                <div class="grid grid-cols-2 gap-1.5 pt-1 border-t border-slate-800 text-[11px]">
-                    <button onclick="voltarParaServicos()" class="text-slate-400 hover:text-amber-400 py-1 transition text-center cursor-pointer flex items-center justify-center gap-1">
+                <div class="flex gap-1.5 w-full">
+                    <a href="${linkWhatsApp}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center text-xs bg-hornet-500 hover:bg-hornet-600 text-ebony-900 font-extrabold px-3 py-3 rounded-xl transition flex items-center justify-center gap-2 active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Confirmar no WhatsApp
+                    </a>
+                    <button type="button" id="btnCopiarComanda" onclick="copiarComanda()" title="Copiar resumo" class="bg-ebony-800 hover:bg-ebony-700 text-sand-100 border border-ebony-700 px-3 py-3 rounded-xl text-xs font-semibold transition cursor-pointer shrink-0">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+                <div class="grid grid-cols-2 gap-1.5 pt-1 border-t border-ebony-800 text-[11px]">
+                    <button type="button" onclick="voltarParaServicos()" class="text-sand-400 hover:text-sand-100 py-1 transition text-center cursor-pointer flex items-center justify-center gap-1">
                         <i class="fa-solid fa-scissors text-[9px]"></i> Trocar Serviço
                     </button>
-                    <button onclick="voltarParaBarbeiro()" class="text-slate-400 hover:text-amber-400 py-1 transition text-center cursor-pointer flex items-center justify-center gap-1">
+                    <button type="button" onclick="voltarParaBarbeiro()" class="text-sand-400 hover:text-sand-100 py-1 transition text-center cursor-pointer flex items-center justify-center gap-1">
                         <i class="fa-solid fa-user text-[9px]"></i> Trocar Barbeiro
                     </button>
                 </div>
-                <button onclick="recomecarAgendamento()" class="text-center text-[10px] text-slate-500 hover:text-slate-300 transition cursor-pointer">
+                <button type="button" onclick="recomecarAgendamento()" class="text-center text-[10px] text-sand-500 hover:text-sand-300 transition cursor-pointer">
                     <i class="fa-solid fa-rotate-right mr-1"></i> Reiniciar do zero
                 </button>
             `;
         }
 
+        function copiarComanda() {
+            if (!ultimoTextoComanda || !navigator.clipboard) return;
+            navigator.clipboard.writeText(ultimoTextoComanda).then(() => {
+                const btn = document.getElementById('btnCopiarComanda');
+                if (!btn) return;
+                btn.innerHTML = '<i class="fa-solid fa-check text-hornet-500"></i>';
+                setTimeout(() => {
+                    btn.innerHTML = '<i class="fa-regular fa-copy"></i>';
+                }, 1800);
+            });
+        }
+
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 const chat = document.getElementById('chatBox');
-                if (chat && !chat.classList.contains('hidden')) toggleChat(false);
+                if (chat && chat.classList.contains('is-open')) toggleChat(false);
             }
         });
     </script>
 
     <!-- Lenis + GSAP ScrollTrigger -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
     <script>
-        (function initBarbeariaMotion() {
+        window.addEventListener('DOMContentLoaded', () => {
             const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             let lenis = null;
 
             if (!prefersReduced && typeof Lenis !== 'undefined') {
                 lenis = new Lenis({
-                    duration: 1.05,
+                    duration: 1.0,
                     easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
                     smoothWheel: true
                 });
@@ -913,7 +1174,7 @@
                         const target = document.querySelector(href);
                         if (target) {
                             e.preventDefault();
-                            lenis.scrollTo(target, { offset: -72 });
+                            lenis.scrollTo(target, { offset: -80 });
                         }
                     });
                 });
@@ -922,33 +1183,35 @@
             if (!prefersReduced && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
                 gsap.registerPlugin(ScrollTrigger);
 
-                gsap.from('header h1, header p', {
-                    y: 22,
+                // Entrada com corte seco de navalha no Hero
+                gsap.from('header .razor-reveal', {
+                    clipPath: 'inset(0 100% 0 0)',
                     opacity: 0,
-                    duration: 0.8,
-                    stagger: 0.1,
-                    ease: 'power3.out',
-                    clearProps: 'transform,opacity'
+                    x: -12,
+                    duration: 0.7,
+                    stagger: 0.08,
+                    ease: 'power4.out',
+                    clearProps: 'clipPath,transform,opacity'
                 });
 
-                document.querySelectorAll('#servicos .grid > div, #galeria .grid > div, #diferenciais .grid > div, #contato .grid > div').forEach((card, idx) => {
+                document.querySelectorAll('#servicos article, #equipe .grid > div, #galeria .grid > div, #diferenciais .grid > div, #avaliacoes blockquote').forEach((card, idx) => {
                     gsap.from(card, {
-                        y: 26,
+                        y: 18,
                         opacity: 0,
-                        duration: 0.7,
-                        delay: (idx % 3) * 0.08,
-                        ease: 'power2.out',
+                        duration: 0.55,
+                        delay: (idx % 3) * 0.07,
+                        ease: 'power3.out',
                         clearProps: 'transform,opacity',
                         scrollTrigger: {
                             trigger: card,
-                            start: 'top 92%',
+                            start: 'top 90%',
                             once: true
                         }
                     });
                 });
             }
-        })();
+        });
     </script>
-    <script src="https://oppikoferstudioweb.vercel.app/Assets/demo-bar.js" data-modelo="Barbearia Viking Blade" data-mensagem="Olá, equipe da Oppikofer Studio Web! Estava vendo o modelo Barbearia Viking Blade e quero uma página com pré-agendamento para o meu negócio." defer></script>
+    <script src="https://oppikoferstudioweb.com.br/Assets/demo-bar.js" data-modelo="Barbearia Viking Blade" data-mensagem="Olá, equipe da Oppikofer Studio Web! Estava vendo o modelo Barbearia Viking Blade e quero uma página com pré-agendamento para o meu negócio." defer></script>
 </body>
 </html>
