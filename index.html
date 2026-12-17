@@ -1144,11 +1144,11 @@ Olá! Fiz meu pré-agendamento pelo site e gostaria de confirmar o horário disp
     </script>
 
     <!-- Lenis + GSAP ScrollTrigger -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script>
-        window.addEventListener('DOMContentLoaded', () => {
+        (function initBarbeariaMotion() {
             const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             let lenis = null;
 
@@ -1230,7 +1230,7 @@ Olá! Fiz meu pré-agendamento pelo site e gostaria de confirmar o horário disp
                     ScrollTrigger.refresh();
                 });
             }
-        });
+        })();
     </script>
     <script src="https://oppikoferstudioweb.com.br/Assets/demo-bar.js" data-modelo="Barbearia Viking Blade" data-mensagem="Olá, equipe da Oppikofer Studio Web! Estava vendo o modelo Barbearia Viking Blade e quero uma página com pré-agendamento para o meu negócio." defer></script>
 </body>
