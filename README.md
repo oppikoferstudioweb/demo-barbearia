@@ -12,7 +12,7 @@ Site com estética escura quente (paleta Ébano `#110E0C`, Areia/Bronze `#F4EDE4
 
 ## 🛠️ Tecnologias Utilizadas
 - HTML5, CSS3 & Tailwind CSS
-- Tipografia: Outfit + Plus Jakarta Sans
+- Tipografia: Barlow Condensed + Plus Jakarta Sans
 - JavaScript (ES6+) + Lenis + GSAP ScrollTrigger
 - Design Responsivo Mobile-First
 

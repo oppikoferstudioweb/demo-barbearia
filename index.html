@@ -32,7 +32,7 @@
     <!-- Tipografia Display & UI -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -41,7 +41,7 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        display: ['Outfit', 'sans-serif'],
+                        display: ['"Barlow Condensed"', 'sans-serif'],
                         sans: ['"Plus Jakarta Sans"', 'sans-serif']
                     },
                     colors: {
@@ -1149,23 +1149,16 @@ Olá! Fiz meu pré-agendamento pelo site e gostaria de confirmar o horário disp
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script>
         (function initBarbeariaMotion() {
-            const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             let lenis = null;
 
-            if (!prefersReduced && typeof Lenis !== 'undefined') {
+            if (typeof Lenis !== 'undefined') {
                 lenis = new Lenis({
-                    duration: 1.0,
+                    duration: 0.95,
                     easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-                    smoothWheel: true
+                    touchMultiplier: 1.2,
+                    smoothWheel: true,
+                    smoothTouch: false
                 });
-                function raf(time) {
-                    lenis.raf(time);
-                    requestAnimationFrame(raf);
-                }
-                requestAnimationFrame(raf);
-                if (typeof ScrollTrigger !== 'undefined') {
-                    lenis.on('scroll', ScrollTrigger.update);
-                }
 
                 document.querySelectorAll('a[href^="#"]').forEach(link => {
                     link.addEventListener('click', (e) => {
@@ -1180,8 +1173,14 @@ Olá! Fiz meu pré-agendamento pelo site e gostaria de confirmar o horário disp
                 });
             }
 
-            if (!prefersReduced && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+            if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
                 gsap.registerPlugin(ScrollTrigger);
+
+                if (lenis) {
+                    lenis.on('scroll', ScrollTrigger.update);
+                    gsap.ticker.add((time) => lenis.raf(time * 1000));
+                    gsap.ticker.lagSmoothing(0);
+                }
 
                 // Entrada com corte seco de navalha no Hero
                 gsap.from('header .razor-reveal', {
